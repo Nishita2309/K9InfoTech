@@ -38,7 +38,7 @@ export function ThemeToggle({ variant = 'icon', className = '' }: ThemeTogglePro
               exit={{ rotate: -90, opacity: 0, scale: 0.5 }}
               transition={{ duration: 0.2 }}
             >
-              <Moon className="w-4 h-4 text-indigo-500" />
+              <Moon className="w-4 h-4 text-[#0057D9]" />
             </motion.span>
           )}
         </AnimatePresence>
@@ -54,7 +54,7 @@ export function ThemeToggle({ variant = 'icon', className = '' }: ThemeTogglePro
       whileHover={{ scale: 1.08 }}
       whileTap={{ scale: 0.92 }}
       className={`relative w-9 h-9 rounded-xl flex items-center justify-center
-        bg-gray-100 border border-gray-200 text-indigo-500
+        bg-gray-100 border border-gray-200 text-[#0057D9]
         dark:bg-slate-700 dark:border-slate-600 dark:text-amber-400
         hover:bg-gray-200 dark:hover:bg-slate-600
         transition-colors duration-200 ${className}`}

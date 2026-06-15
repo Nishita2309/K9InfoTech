@@ -113,7 +113,7 @@ export function AnimatedAuthPanel({ mode }: { mode: "login" | "register" }) {
     <div
       className="relative flex flex-col items-center justify-center h-full overflow-hidden select-none"
       style={{
-        background: "linear-gradient(145deg, #1e3a8a 0%, #1d4ed8 35%, #2563eb 60%, #3b82f6 80%, #60a5fa 100%)",
+        background: "linear-gradient(135deg, #0057D9 0%, #0B1F3A 100%)",
       }}
     >
       {/* Mesh noise overlay */}
@@ -129,7 +129,7 @@ export function AnimatedAuthPanel({ mode }: { mode: "login" | "register" }) {
       <div
         className="absolute inset-0"
         style={{
-          background: "radial-gradient(ellipse at 40% 40%, rgba(96,165,250,0.3) 0%, transparent 60%)",
+          background: "radial-gradient(ellipse at 40% 40%, rgba(0,87,217,0.3) 0%, transparent 60%)",
         }}
       />
 
@@ -169,10 +169,10 @@ export function AnimatedAuthPanel({ mode }: { mode: "login" | "register" }) {
         />
 
         {/* Orbiting dots */}
-        <OrbitDot radius={110} duration={8}  delay={0}   color="#93c5fd" />
-        <OrbitDot radius={110} duration={8}  delay={4}   color="#bfdbfe" />
-        <OrbitDot radius={155} duration={14} delay={2}   color="#60a5fa" />
-        <OrbitDot radius={155} duration={14} delay={9}   color="#dbeafe" />
+        <OrbitDot radius={110} duration={8}  delay={0}   color="#5A9FFD" />
+        <OrbitDot radius={110} duration={8}  delay={4}   color="#B3D5FF" />
+        <OrbitDot radius={155} duration={14} delay={2}   color="#5A9FFD" />
+        <OrbitDot radius={155} duration={14} delay={9}   color="#D1E3FF" />
       </div>
 
       {/* Central character / avatar */}
@@ -188,7 +188,7 @@ export function AnimatedAuthPanel({ mode }: { mode: "login" | "register" }) {
           style={{
             background: "linear-gradient(135deg, rgba(255,255,255,0.25) 0%, rgba(255,255,255,0.08) 100%)",
             border: "2px solid rgba(255,255,255,0.3)",
-            boxShadow: "0 0 60px rgba(96,165,250,0.4), inset 0 1px 0 rgba(255,255,255,0.3)",
+            boxShadow: "0 0 60px rgba(0,87,217,0.4), inset 0 1px 0 rgba(255,255,255,0.3)",
           }}
           animate={{ y: [0, -8, 0] }}
           transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
@@ -228,7 +228,7 @@ export function AnimatedAuthPanel({ mode }: { mode: "login" | "register" }) {
           animate={{ opacity: 1 }}
           transition={{ duration: 0.7, delay: 0.6 }}
         >
-          <div className="text-white/50 text-xs font-bold uppercase tracking-[0.2em] mb-2">TechElite</div>
+          <div className="text-white/50 text-xs font-bold uppercase tracking-[0.2em] mb-2">K9 Info Tech</div>
           <h2 className="text-white text-2xl font-extrabold leading-tight mb-3" style={{ fontFamily: "'Exo 2', sans-serif" }}>
             {isLogin ? "Welcome back,\nlearner!" : "Start your\nlearning journey"}
           </h2>

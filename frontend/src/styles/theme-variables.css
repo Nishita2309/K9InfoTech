@@ -2,30 +2,34 @@
    Import this at the BOTTOM of your index.css:
    @import './theme-variables.css';
    
-   This file does TWO things:
-   1. Sets CSS custom properties for the TechElite palette
-   2. Globally overrides Tailwind/base colors in dark mode so even pages
-      that haven't been manually updated get a dark background
+  This file does TWO things:
+  1. Sets CSS custom properties for the K9 Info Tech palette
+  2. Globally overrides Tailwind/base colors in dark mode so even pages
+    that haven't been manually updated get a dark background
 ─────────────────────────────────────────────────────────────────────────── */
 
 /* ── Light tokens ─────────────────────────────────────────────────────── */
 :root {
-  --te-bg:         #ffffff;
-  --te-surface:    #f8fafc;
-  --te-card:       #ffffff;
-  --te-border:     #e2e8f0;
-  --te-text:       #0f172a;
-  --te-muted:      #94a3b8;
+  --te-bg:         #FFFFFF;
+  --te-surface:    #FFFFFF;
+  --te-card:       #FFFFFF;
+  --te-border:     rgba(11,31,58,0.12);
+  --te-text:       #0B1F3A; /* Dark Navy - PRIMARY */
+  --te-muted:      #6B8096;
+  --te-primary:    #0057D9; /* Royal Blue - REDUCED USAGE */
+  --te-accent:     #F5A623; /* Orange/Gold - INCREASED USAGE */
 }
 
 /* ── Dark tokens ──────────────────────────────────────────────────────── */
 .dark {
-  --te-bg:         #0d1117;
-  --te-surface:    #161b22;
-  --te-card:       #1c2230;
-  --te-border:     #21293a;
-  --te-text:       #e2e8f0;
-  --te-muted:      #64748b;
+  --te-bg:         #0B1F3A; /* Dark Navy - PRIMARY */
+  --te-surface:    #0B1F3A;
+  --te-card:       #0F273F;
+  --te-border:     #123247;
+  --te-text:       #FFFFFF;
+  --te-muted:      #9FB3C8;
+  --te-primary:    #0057D9; /* Royal Blue - REDUCED USAGE */
+  --te-accent:     #F5A623; /* Orange/Gold - INCREASED USAGE */
 }
 
 /* ── GLOBAL dark page background ─────────────────────────────────────── */
@@ -90,8 +94,12 @@
 .dark .border-slate-300 { border-color: #2d3748; }
 
 /* Blue pill / badge backgrounds */
-.dark .bg-blue-50  { background-color: rgba(30, 58, 138, 0.25); }
-.dark .bg-blue-100 { background-color: rgba(30, 58, 138, 0.35); }
+.dark .bg-blue-50  { background-color: rgba(0, 87, 217, 0.15); }
+.dark .bg-blue-100 { background-color: rgba(0, 87, 217, 0.25); }
+
+/* Orange pill / badge backgrounds - INCREASED USAGE */
+.dark .bg-orange-50  { background-color: rgba(245, 166, 35, 0.15); }
+.dark .bg-orange-100 { background-color: rgba(245, 166, 35, 0.25); }
 
 /* Gradient hero backgrounds */
 .dark .from-white { --tw-gradient-from: #0d1117; }
@@ -146,6 +154,6 @@ canvas,
 .dark input:focus,
 .dark textarea:focus,
 .dark select:focus {
-  border-color: #60a5fa;
-  box-shadow: 0 0 0 3px rgba(96,165,250,0.15);
+  border-color: #0057D9;
+  box-shadow: 0 0 0 3px rgba(0,87,217,0.15);
 }

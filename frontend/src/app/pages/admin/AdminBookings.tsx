@@ -111,7 +111,7 @@ export function AdminBookings() {
             >
               <div className="flex items-start justify-between gap-4">
                 <div className="flex items-start gap-3 min-w-0 flex-1">
-                  <div className="w-10 h-10 rounded-full bg-gradient-to-br from-blue-500 to-blue-700 flex items-center justify-center text-white font-black text-sm shrink-0">
+                  <div className="w-10 h-10 rounded-full bg-gradient-to-br from-[#0057D9] to-[#0047B3] flex items-center justify-center text-white font-black text-sm shrink-0">
                     {b.name.charAt(0)}
                   </div>
                   <div className="min-w-0">

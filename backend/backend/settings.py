@@ -69,18 +69,26 @@ DATABASE_URL = os.getenv('DATABASE_URL')
 
 if DATABASE_URL:
     import dj_database_url
-    DATABASES = {
-        'default': dj_database_url.config(
-            default=DATABASE_URL,
-            conn_max_age=600,
-            ssl_require=True,
-        )
-    }
+    if DATABASE_URL.startswith('sqlite'):
+        DATABASES = {
+            'default': dj_database_url.config(
+                default=DATABASE_URL,
+                conn_max_age=600,
+            )
+        }
+    else:
+        DATABASES = {
+            'default': dj_database_url.config(
+                default=DATABASE_URL,
+                conn_max_age=600,
+                ssl_require=True,
+            )
+        }
 else:
     DATABASES = {
         'default': {
             'ENGINE': 'django.db.backends.postgresql',
-            'NAME': 'techelite_db',
+            'NAME': 'k9_db',
             'USER': 'postgres',
             'PASSWORD': '6126',
             'HOST': 'localhost',
@@ -127,7 +135,7 @@ EMAIL_PORT          = 587
 EMAIL_USE_TLS       = True
 EMAIL_HOST_USER     = os.getenv('EMAIL_HOST_USER', '')
 EMAIL_HOST_PASSWORD = os.getenv('EMAIL_HOST_PASSWORD', '')
-DEFAULT_FROM_EMAIL  = f"TechElite IT Solutions <{os.getenv('EMAIL_HOST_USER', '')}>"
+DEFAULT_FROM_EMAIL  = f"K9 Info Tech Pvt Ltd <{os.getenv('EMAIL_HOST_USER', '')}>"
 
 # ── Admin emails — both receive every notification ────────────────────────────
 ADMIN_EMAILS = [

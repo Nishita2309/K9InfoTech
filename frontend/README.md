@@ -1,4 +1,4 @@
-# TechElite IT Solutions - Training Institute Website
+# K9 Info Tech Pvt Ltd - Training & Technology Solutions Website
 
 A modern, multi-page web application for an IT training institute built with React, TypeScript, Tailwind CSS, and Motion animations. The website features a clean, professional design with blue/indigo color scheme perfect for education, responsive layouts, and comprehensive functionality for course bookings and placement information.
 
@@ -53,7 +53,7 @@ A modern, multi-page web application for an IT training institute built with Rea
 1. **Clone the repository**
    ```bash
    git clone <repository-url>
-   cd techelite-website
+   cd k9infotech-website
    ```
 
 2. **Install dependencies**
@@ -82,7 +82,7 @@ The development server will start at `http://localhost:5173`
 ## 📁 Project Structure
 
 ```
-techelite-website/
+k9infotech-website/
 ├── src/
 │   ├── app/
 │   │   ├── components/
@@ -250,7 +250,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## 👥 Authors
 
-- **TechElite IT Solutions** - Initial work
+ - **K9 Info Tech Pvt Ltd** - Initial work
 
 ## 🙏 Acknowledgments
 
@@ -262,8 +262,8 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## 📞 Support
 
-For support, email info@techelite.com or visit our contact page.
+For support, email info@k9infotech.com or visit our contact page.
 
 ---
 
-**Made with ❤️ by TechElite IT Solutions**
+**Made with ❤️ by K9 Info Tech Pvt Ltd**

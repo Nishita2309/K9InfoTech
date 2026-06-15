@@ -14,18 +14,18 @@ interface Announcement {
 }
 
 const BADGE_STYLES: Record<string, string> = {
-  blue:   'bg-blue-100 text-blue-700 border-blue-200',
-  green:  'bg-emerald-100 text-emerald-700 border-emerald-200',
-  orange: 'bg-orange-100 text-orange-700 border-orange-200',
-  red:    'bg-rose-100 text-rose-700 border-rose-200',
+  blue:   'bg-[#0B1F3A] text-white border-[#0B1F3A] hover:scale-105 transition-transform duration-200 hover:shadow-lg',
+  green:  'bg-white text-[#0B1F3A] border-[#0B1F3A] hover:scale-105 transition-transform duration-200 hover:shadow-lg',
+  orange: 'bg-[#0B1F3A] text-white border-[#0B1F3A] hover:scale-105 transition-transform duration-200 hover:shadow-lg',
+  red:    'bg-white text-[#0B1F3A] border-[#0B1F3A] hover:scale-105 transition-transform duration-200 hover:shadow-lg',
   purple: 'bg-violet-100 text-violet-700 border-violet-200',
 };
 
 // Fallback items shown if API is unavailable
 const FALLBACK: Announcement[] = [
-  { id: 1, text: 'New batch starting for Cyber Security — limited seats available!', badge: 'New Batch', badge_color: 'blue',   is_active: true, order: 1 },
-  { id: 2, text: 'Free demo class every Saturday at 10 AM — register now.',         badge: 'Free Demo', badge_color: 'green',  is_active: true, order: 2 },
-  { id: 3, text: 'AWS & Azure certifications — early bird discount ends soon.',      badge: 'Offer',     badge_color: 'orange', is_active: true, order: 3 },
+  { id: 1, text: 'New batch starting for Cyber Security — limited seats available!', badge: 'New Batch', badge_color: 'green',   is_active: true, order: 1 },
+  { id: 2, text: 'Free demo class every Saturday at 10 AM — register now.',         badge: 'Free Demo', badge_color: 'blue',  is_active: true, order: 2 },
+  { id: 3, text: 'AWS & Azure certifications — early bird discount ends soon.',      badge: 'Offer',     badge_color: 'red', is_active: true, order: 3 },
 ];
 
 export function AnnouncementBar() {
@@ -55,7 +55,7 @@ export function AnnouncementBar() {
     <div
       className="relative z-40 w-full overflow-hidden"
       style={{
-        background: 'linear-gradient(90deg, #1e40af 0%, #2563eb 40%, #3b82f6 70%, #1d4ed8 100%)',
+        background: 'linear-gradient(90deg, #F5A623 0%, #E89A18 50%, #D98B00 100%)',
         height: 40,
       }}
     >
@@ -91,10 +91,10 @@ export function AnnouncementBar() {
 
       {/* Left megaphone badge */}
       <div className="absolute left-0 top-0 bottom-0 z-10 flex items-center pl-3 pr-4"
-        style={{ background: 'linear-gradient(90deg, #1e3a8a 80%, transparent)' }}>
+        style={{ background: 'linear-gradient(90deg, #F5A623 80%, transparent)' }}>
         <div className="flex items-center gap-1.5 text-white/90">
-          <Megaphone size={13} strokeWidth={2.5} />
-          <span className="text-[10px] font-bold uppercase tracking-widest hidden sm:block">
+          <Megaphone size={13} strokeWidth={2.5} className="text-white" />
+          <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-[#0B1F3A] text-white hidden sm:block">
             News
           </span>
         </div>
@@ -131,7 +131,7 @@ export function AnnouncementBar() {
               {item.link && (
                 <a
                   href={item.link}
-                  className="flex items-center gap-0.5 text-[10px] font-bold text-white underline underline-offset-2 decoration-white/50 hover:text-white hover:decoration-white transition-colors shrink-0"
+                  className="flex items-center gap-0.5 text-[10px] font-bold text-white bg-[#F5A623] hover:bg-[#D98B00] px-2 py-0.5 rounded-full transition-colors shrink-0"
                   target={item.link.startsWith('http') ? '_blank' : '_self'}
                   rel="noreferrer"
                   onClick={e => e.stopPropagation()}
@@ -142,7 +142,7 @@ export function AnnouncementBar() {
               )}
 
               {/* Dot separator */}
-              <span className="text-white/25 text-lg leading-none select-none">·</span>
+              <span className="text-lg leading-none select-none" style={{ color: 'rgba(255,255,255,0.6)' }}>·</span>
             </span>
           ))}
         </div>
@@ -150,10 +150,10 @@ export function AnnouncementBar() {
 
       {/* Right fade + dismiss button */}
       <div className="absolute right-0 top-0 bottom-0 flex items-center pr-2 pl-8"
-        style={{ background: 'linear-gradient(270deg, #1d4ed8 60%, transparent)' }}>
+        style={{ background: 'linear-gradient(270deg, #D98B00 60%, transparent)' }}>
         <button
           onClick={() => setDismissed(true)}
-          className="text-white/60 hover:text-white transition-colors p-1 rounded"
+          className="text-white hover:text-[#0B1F3A] transition-colors p-1 rounded"
           aria-label="Dismiss announcement bar"
         >
           <X size={13} strokeWidth={2.5} />

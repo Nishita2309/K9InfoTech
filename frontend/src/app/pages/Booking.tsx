@@ -35,10 +35,10 @@ export function Booking() {
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) =>
     setFormData({ ...formData, [e.target.name]: e.target.value });
 
-  const inputCls = "w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-[#2d3748] bg-white dark:bg-[#161b22] text-gray-900 dark:text-slate-100 placeholder-gray-400 dark:placeholder-slate-500 focus:border-blue-500 dark:focus:border-blue-400 focus:ring-2 focus:ring-blue-200 dark:focus:ring-blue-900/40 outline-none transition-all";
+  const inputCls = "w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-[#2d3748] bg-white dark:bg-[#161b22] text-gray-900 dark:text-slate-100 placeholder-gray-400 dark:placeholder-slate-500 focus:border-[#0057D9] dark:focus:border-[#5A9FFD] focus:ring-2 focus:ring-[#E8F1FF] dark:focus:ring-[#0057D9]/40 outline-none transition-all";
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-50 via-white to-indigo-50 dark:from-[#0d1117] dark:via-[#0f172a] dark:to-[#0d1117] pt-24 pb-16">
+    <div className="min-h-screen bg-gradient-to-br from-[#E8F1FF] via-white to-[#D1E3FF] dark:from-[#0d1117] dark:via-[#0f172a] dark:to-[#0d1117] pt-24 pb-16">
       <div className="max-w-4xl mx-auto px-6">
         <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }} className="text-center mb-12">
           <h1 className="text-4xl md:text-5xl font-bold text-gray-900 dark:text-white mb-4">Book Your Free Demo</h1>
@@ -50,8 +50,8 @@ export function Booking() {
 
           {submitted ? (
             <motion.div initial={{ opacity: 0, scale: 0.8 }} animate={{ opacity: 1, scale: 1 }} className="text-center py-12">
-              <div className="w-20 h-20 bg-blue-100 dark:bg-blue-900/40 rounded-full flex items-center justify-center mx-auto mb-6">
-                <svg className="w-10 h-10 text-blue-600 dark:text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <div className="w-20 h-20 bg-[#E8F1FF] dark:bg-[#0057D9]/40 rounded-full flex items-center justify-center mx-auto mb-6">
+                <svg className="w-10 h-10 text-[#0057D9] dark:text-[#5A9FFD]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
                 </svg>
               </div>
@@ -65,13 +65,13 @@ export function Booking() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div>
                   <label htmlFor="name" className="flex items-center gap-2 text-sm font-semibold text-gray-700 dark:text-slate-300 mb-2">
-                    <User size={18} className="text-blue-600 dark:text-blue-400" /> Full Name *
+                    <User size={18} className="text-[#0057D9] dark:text-[#5A9FFD]" /> Full Name *
                   </label>
                   <input type="text" id="name" name="name" value={formData.name} onChange={handleChange} required className={inputCls} placeholder="John Doe" />
                 </div>
                 <div>
                   <label htmlFor="email" className="flex items-center gap-2 text-sm font-semibold text-gray-700 dark:text-slate-300 mb-2">
-                    <Mail size={18} className="text-blue-600 dark:text-blue-400" /> Email Address *
+                    <Mail size={18} className="text-[#0057D9] dark:text-[#5A9FFD]" /> Email Address *
                   </label>
                   <input type="email" id="email" name="email" value={formData.email} onChange={handleChange} required className={inputCls} placeholder="john@example.com" />
                 </div>
@@ -79,7 +79,7 @@ export function Booking() {
 
               <div>
                 <label htmlFor="phone" className="flex items-center gap-2 text-sm font-semibold text-gray-700 dark:text-slate-300 mb-2">
-                  <Phone size={18} className="text-blue-600 dark:text-blue-400" /> Phone Number *
+                  <Phone size={18} className="text-[#0057D9] dark:text-[#5A9FFD]" /> Phone Number *
                 </label>
                 <input type="tel" id="phone" name="phone" value={formData.phone} onChange={handleChange} required className={inputCls} placeholder="+91 98765 43210" />
               </div>
@@ -112,13 +112,13 @@ export function Booking() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div>
                   <label htmlFor="date" className="flex items-center gap-2 text-sm font-semibold text-gray-700 dark:text-slate-300 mb-2">
-                    <Calendar size={18} className="text-blue-600 dark:text-blue-400" /> Preferred Date *
+                    <Calendar size={18} className="text-[#0057D9] dark:text-[#5A9FFD]" /> Preferred Date *
                   </label>
                   <input type="date" id="date" name="date" value={formData.date} onChange={handleChange} required min={new Date().toISOString().split('T')[0]} className={inputCls} />
                 </div>
                 <div>
                   <label htmlFor="time" className="flex items-center gap-2 text-sm font-semibold text-gray-700 dark:text-slate-300 mb-2">
-                    <Clock size={18} className="text-blue-600 dark:text-blue-400" /> Preferred Time *
+                    <Clock size={18} className="text-[#0057D9] dark:text-[#5A9FFD]" /> Preferred Time *
                   </label>
                   <select id="time" name="time" value={formData.time} onChange={handleChange} required className={inputCls}>
                     <option value="">Select time</option>
@@ -135,13 +135,13 @@ export function Booking() {
 
               <div>
                 <label htmlFor="message" className="flex items-center gap-2 text-sm font-semibold text-gray-700 dark:text-slate-300 mb-2">
-                  <MessageSquare size={18} className="text-blue-600 dark:text-blue-400" /> Additional Message
+                  <MessageSquare size={18} className="text-[#0057D9] dark:text-[#5A9FFD]" /> Additional Message
                 </label>
                 <textarea id="message" name="message" value={formData.message} onChange={handleChange} rows={4} className={inputCls + " resize-none"} placeholder="Tell us about your goals and expectations..." />
               </div>
 
               <motion.button type="submit" disabled={loading} whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.98 }}
-                className="w-full bg-blue-600 text-white py-4 rounded-lg font-semibold text-lg hover:bg-blue-700 transition-all duration-300 shadow-lg hover:shadow-xl disabled:opacity-60">
+                className="w-full bg-[#0057D9] text-white py-4 rounded-lg font-semibold text-lg hover:bg-[#0047B3] transition-all duration-300 shadow-lg hover:shadow-xl disabled:opacity-60">
                 {loading ? 'Submitting...' : 'Book Free Demo'}
               </motion.button>
 

@@ -13,7 +13,7 @@ const staticCourses = [
     schedule: 'Mon-Fri, 10 AM - 1 PM',
     description: 'Master VAPT with hands-on labs in our security range. No prior coding needed.',
     topics: ['Network Security', 'VAPT Tools', 'Ethical Hacking',  'Zero Coding'],
-    accent: 'from-blue-700 via-blue-600 to-cyan-500',
+    accent: 'from-[#0057D9] via-[#0047B3] to-[#F5A623]',
     img: 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=600&q=80',
   },
   {
@@ -40,7 +40,7 @@ const staticCourses = [
     schedule: 'Mon-Fri, 2 PM - 5 PM',
     description: 'CI/CD, containerization & multi-cloud infrastructure with real enterprise projects.',
     topics: ['Jenkins', 'Docker', 'Kubernetes', 'Terraform', 'Multi-Cloud'],
-    accent: 'from-indigo-600 via-blue-600 to-violet-500',
+    accent: 'from-[#0B1F3A] via-[#0057D9] to-[#F5A623]',
     img: 'https://images.unsplash.com/photo-1667372393119-3d4c48d07fc9?w=600&q=80',
   },
   {
@@ -67,7 +67,7 @@ const staticCourses = [
     schedule: 'Mon-Fri, 6 PM - 8 PM',
     description: 'Core Java, Spring Boot, and Selenium automation testing for job-ready graduates.',
     topics: ['Core Java', 'Spring Boot', 'Selenium', 'JUnit', 'API Testing'],
-    accent: 'from-blue-700 via-blue-600 to-indigo-600',
+    accent: 'from-[#0057D9] via-[#0047B3] to-[#0B1F3A]',
     img: 'https://images.unsplash.com/photo-1516116216624-53e697fedbea?w=600&q=80',
   },
   {
@@ -76,7 +76,7 @@ const staticCourses = [
     schedule: 'Mon-Fri, 10 AM - 1 PM',
     description: 'Operate in a live SOC environment — detect, investigate, and respond to real threats.',
     topics: ['SIEM Tools', 'Threat Detection', 'Incident Response', 'Log Analysis', 'SOC Workflow'],
-    accent: 'from-slate-700 via-slate-600 to-blue-600',
+    accent: 'from-[#0B1F3A] via-[#132A4C] to-[#0057D9]',
     img: 'https://images.unsplash.com/photo-1614064641938-3bbee52942c7?w=600&q=80',
   },
 ];
@@ -90,7 +90,7 @@ function CourseCard({ course, index }: { course: typeof staticCourses[0]; index:
       transition={{ duration: 0.5, delay: index * 0.07 }}
       whileHover={{ y: -6, transition: { duration: 0.22 } }}
       className="group bg-white rounded-2xl overflow-hidden border border-gray-100 hover:border-blue-200 hover:shadow-2xl transition-all duration-300"
-      style={{ boxShadow: '0 2px 16px rgba(37,99,235,0.06)' }}
+      style={{ boxShadow: '0 2px 16px rgba(0,87,217,0.06)' }}
     >
       <div className="relative h-44 overflow-hidden">
         <img src={course.img} alt={course.title} className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
@@ -185,7 +185,7 @@ export function OfflineCourses() {
             initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.2 }}
             style={{ fontFamily: "'Exo 2', sans-serif" }}>
             Classroom{' '}
-            <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-600 via-blue-500 to-indigo-500">Training</span>
+            <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#0057D9] via-[#0057D9] to-[#F5A623]">Training</span>
           </motion.h1>
 
           <motion.p className="text-lg md:text-xl text-gray-500 max-w-2xl mx-auto mb-10 leading-relaxed"
@@ -214,7 +214,7 @@ export function OfflineCourses() {
       {/* ── Courses Grid ─────────────────────────────────────────────────── */}
       <section className="relative py-16 bg-white overflow-hidden">
         <div className="absolute inset-0 opacity-[0.03] pointer-events-none"
-          style={{ backgroundImage: 'radial-gradient(circle, #2563eb 1px, transparent 1px)', backgroundSize: '32px 32px' }} />
+          style={{ backgroundImage: 'radial-gradient(circle, #0057D9 1px, transparent 1px)', backgroundSize: '32px 32px' }} />
         <div className="relative z-10 max-w-7xl mx-auto px-6">
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="text-center mb-12">
             <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-blue-200 bg-blue-50 text-blue-600 text-sm font-semibold mb-4">
@@ -222,7 +222,7 @@ export function OfflineCourses() {
             </div>
             <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 mb-3" style={{ fontFamily: "'Exo 2', sans-serif" }}>
               Classroom{' '}
-              <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-indigo-500">Programs</span>
+              <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#0057D9] to-[#F5A623]">Programs</span>
             </h2>
             <p className="text-gray-400 text-lg">Industry-aligned, hands-on, job-focused training</p>
           </motion.div>
@@ -253,9 +253,9 @@ export function OfflineCourses() {
                 <p className="text-gray-500 mb-6">Experience world-class infrastructure and meet our expert trainers in person.</p>
                 <div className="space-y-4">
                   {[
-                    { icon: MapPin,   label: 'Address',  value: 'Plot no.231, 2nd floor, Road no.12, Swamy Ayyappa Society, Madhapur, Hyderabad-500081 \n  Road no.2, Dhanalaxmi Center, ICICI Bank Building, 3rd Floor, KPHB Colony, Hyderabad-500072', sub: 'www.techeliteitsolutions.com' },
+                    { icon: MapPin,   label: 'Address',  value: 'Plot no.231, 2nd floor, Road no.12, Swamy Ayyappa Society, Madhapur, Hyderabad-500081', sub: 'www.k9infotech.com' },
                     { icon: Clock,    label: 'Timing',   value: 'Monday – Saturday, 9:00 AM – 7:00 PM' },
-                    { icon: Building, label: 'Contact',  value: '9133966888 · 9133454949' },
+                    { icon: Building, label: 'Contact',  value: '+91 9188494949 · +91 9133919666' },
                   ].map((item, i) => (
                     <div key={i} className="flex items-start gap-3">
                       <div className="w-9 h-9 rounded-xl bg-blue-50 border border-blue-100 flex items-center justify-center flex-shrink-0">
@@ -275,7 +275,7 @@ export function OfflineCourses() {
               <div className="bg-gradient-to-br from-blue-50 to-indigo-50 rounded-2xl h-64 flex items-center justify-center border border-blue-100">
                 <div className="text-center">
                   <MapPin className="text-blue-300 mx-auto mb-3" size={48} />
-                  <p className="font-bold text-gray-700 text-lg" style={{ fontFamily: "'Exo 2', sans-serif" }}>TechElite IT Solutions</p>
+                  <p className="font-bold text-gray-700 text-lg" style={{ fontFamily: "'Exo 2', sans-serif" }}>K9 Info Tech Pvt Ltd</p>
                   <p className="text-sm text-gray-400">Hyderabad, Telangana</p>
                 </div>
               </div>

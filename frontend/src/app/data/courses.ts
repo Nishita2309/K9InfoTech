@@ -1,5 +1,5 @@
 // ── src/data/courses.ts ───────────────────────────────────────────────────
-// Complete course data for all 8 TechElite programs.
+// Complete course data for all 8 K9 Info Tech programs.
 // getCourseBySlug() is used by CourseDetail to look up a course by its URL slug.
 
 export interface CurriculumModule {
@@ -69,7 +69,7 @@ const courses: Course[] = [
     ],
     prerequisites: ['Basic computer knowledge', 'Curiosity about how systems work', 'No programming experience required'],
     instructorInfo: 'Certified Ethical Hacker (CEH) with 10+ years of industry experience',
-    accent: 'from-blue-700 via-blue-600 to-cyan-500',
+    accent: 'from-[#0057D9] via-[#0047B3] to-[#F5A623]',
     img: 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&q=80',
   },
   {
@@ -197,7 +197,7 @@ const courses: Course[] = [
     ],
     prerequisites: ['Basic Linux command line', 'Any programming/scripting familiarity', 'Basic networking concepts'],
     instructorInfo: 'AWS & Azure certified DevOps architect with 12+ years building enterprise pipelines',
-    accent: 'from-indigo-600 via-blue-600 to-violet-500',
+    accent: 'from-[#0B1F3A] via-[#0057D9] to-[#F5A623]',
     img: 'https://images.unsplash.com/photo-1667372393119-3d4c48d07fc9?w=800&q=80',
   },
   {
@@ -326,7 +326,7 @@ const courses: Course[] = [
     ],
     prerequisites: ['Basic computer knowledge', 'No prior programming experience needed', 'Eagerness to learn and practice daily'],
     instructorInfo: 'Senior Java developer & SDET with 9+ years at product companies',
-    accent: 'from-blue-700 via-blue-600 to-indigo-600',
+    accent: 'from-[#0057D9] via-[#0047B3] to-[#0B1F3A]',
     img: 'https://images.unsplash.com/photo-1516116216624-53e697fedbea?w=800&q=80',
   },
   {
@@ -369,7 +369,7 @@ const courses: Course[] = [
     ],
     prerequisites: ['Basic networking knowledge (TCP/IP, DNS, HTTP)', 'Basic understanding of Windows & Linux', 'Cyber Security VAPT course or equivalent experience helpful'],
     instructorInfo: 'SOC Lead analyst with 8+ years detecting nation-state threats at enterprise scale',
-    accent: 'from-slate-700 via-slate-600 to-blue-600',
+    accent: 'from-[#0B1F3A] via-[#132A4C] to-[#0057D9]',
     img: 'https://images.unsplash.com/photo-1614064641938-3bbee52942c7?w=800&q=80',
   },
 ];

@@ -173,7 +173,7 @@ export function AdminDashboard() {
                         className="flex items-center justify-between p-3.5 bg-slate-50 rounded-xl hover:bg-slate-100 transition-colors"
                       >
                         <div className="flex items-center gap-3 min-w-0">
-                          <div className="w-8 h-8 rounded-full bg-gradient-to-br from-blue-500 to-blue-700 flex items-center justify-center text-white font-black text-xs shrink-0">
+                          <div className="w-8 h-8 rounded-full bg-gradient-to-br from-[#0057D9] to-[#0047B3] flex items-center justify-center text-white font-black text-xs shrink-0">
                             {b.name.charAt(0)}
                           </div>
                           <div className="min-w-0">

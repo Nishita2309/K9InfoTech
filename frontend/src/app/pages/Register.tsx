@@ -214,7 +214,7 @@ export function Register() {
 
   /* ── shared input style ── */
   const inputBase = { background: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.1)", color: "white", caretColor: "white" };
-  const onFocus = (e: React.FocusEvent<HTMLInputElement>) => { e.target.style.borderColor = "#3b82f6"; e.target.style.outline = "none"; };
+  const onFocus = (e: React.FocusEvent<HTMLInputElement>) => { e.target.style.borderColor = "#0057D9"; e.target.style.outline = "none"; };
   const onBlur  = (e: React.FocusEvent<HTMLInputElement>) => { e.target.style.borderColor = "rgba(255,255,255,0.1)"; };
   const inputCls = "w-full h-11 px-4 rounded-xl text-sm text-white placeholder-white/25 outline-none transition-all duration-200";
 
@@ -241,7 +241,7 @@ export function Register() {
             style={{ background: "rgba(255,255,255,0.08)", backdropFilter: "blur(8px)" }}>
             <Sparkles className="w-4 h-4" />
           </div>
-          <span>TechElite</span>
+          <span>K9 Info Tech</span>
         </div>
 
         {/* Characters — centred */}
@@ -273,13 +273,13 @@ export function Register() {
             <div className="w-8 h-8 rounded-lg flex items-center justify-center" style={{ background:"rgba(255,255,255,0.08)" }}>
               <Sparkles className="w-4 h-4" />
             </div>
-            <span>TechElite</span>
+            <span>K9 Info Tech</span>
           </div>
 
           {/* Header */}
           <div className="text-center mb-8">
             <h1 className="text-3xl font-bold tracking-tight text-white mb-2">Create Account</h1>
-            <p className="text-sm" style={{ color:"rgba(255,255,255,0.45)" }}>Join TechElite and start your learning journey</p>
+            <p className="text-sm" style={{ color:"rgba(255,255,255,0.45)" }}>Join K9 Info Tech and start your learning journey</p>
           </div>
 
           {/* Form */}
@@ -289,7 +289,7 @@ export function Register() {
             <div className="grid grid-cols-2 gap-3">
               <div className="space-y-1.5">
                 <label className="flex items-center gap-1.5 text-xs font-semibold" style={{ color:"rgba(255,255,255,0.7)" }}>
-                  <User size={12} style={{ color:"#60a5fa" }} /> First Name
+                  <User size={12} style={{ color:"#5A9FFD" }} /> First Name
                 </label>
                 <input type="text" id="firstName" name="firstName" value={formData.firstName} onChange={handleChange}
                   onFocus={(e) => { setIsTyping(true); onFocus(e); }} onBlur={(e) => { setIsTyping(false); onBlur(e); }}
@@ -307,7 +307,7 @@ export function Register() {
             <div className="grid grid-cols-2 gap-3">
               <div className="space-y-1.5">
                 <label className="flex items-center gap-1.5 text-xs font-semibold" style={{ color:"rgba(255,255,255,0.7)" }}>
-                  <Mail size={12} style={{ color:"#60a5fa" }} /> Email
+                  <Mail size={12} style={{ color:"#5A9FFD" }} /> Email
                 </label>
                 <input type="email" id="email" name="email" value={formData.email} onChange={handleChange}
                   onFocus={(e) => { setIsTyping(true); onFocus(e); }} onBlur={(e) => { setIsTyping(false); onBlur(e); }}
@@ -315,7 +315,7 @@ export function Register() {
               </div>
               <div className="space-y-1.5">
                 <label className="flex items-center gap-1.5 text-xs font-semibold" style={{ color:"rgba(255,255,255,0.7)" }}>
-                  <Phone size={12} style={{ color:"#60a5fa" }} /> Phone
+                  <Phone size={12} style={{ color:"#5A9FFD" }} /> Phone
                 </label>
                 <input type="tel" id="phone" name="phone" value={formData.phone} onChange={handleChange}
                   onFocus={onFocus} onBlur={onBlur}
@@ -327,7 +327,7 @@ export function Register() {
             <div className="grid grid-cols-2 gap-3">
               <div className="space-y-1.5">
                 <label className="flex items-center gap-1.5 text-xs font-semibold" style={{ color:"rgba(255,255,255,0.7)" }}>
-                  <Lock size={12} style={{ color:"#60a5fa" }} /> Password
+                  <Lock size={12} style={{ color:"#5A9FFD" }} /> Password
                 </label>
                 <div className="relative">
                   <input id="password" name="password" type={showPassword?"text":"password"} value={formData.password} onChange={handleChange}
@@ -363,7 +363,7 @@ export function Register() {
                 required className="w-4 h-4 mt-0.5 rounded accent-blue-500 flex-shrink-0" />
               <label htmlFor="agreeToTerms" className="text-xs leading-relaxed cursor-pointer select-none" style={{ color:"rgba(255,255,255,0.5)" }}>
                 I agree to the{" "}
-                <Link to="/terms" className="text-blue-400 hover:text-blue-300 font-semibold transition-colors">Terms and Conditions</Link>
+                <Link to="/terms" className="text-[#0057D9] hover:text-[#0047B3] font-semibold transition-colors">Terms and Conditions</Link>
                 {" "}and{" "}
                 <Link to="/privacy" className="text-blue-400 hover:text-blue-300 font-semibold transition-colors">Privacy Policy</Link>
               </label>

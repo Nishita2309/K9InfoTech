@@ -4,7 +4,7 @@
 @import './theme-variables.css';
 
 /* ── src/index.css  (add / merge into your existing file) ───────────────────
-   TechElite dark-theme token system.
+  K9 Info Tech dark-theme token system.
    All dark-mode overrides live here via CSS custom properties.
    Tailwind's `dark:` variant is enabled by setting darkMode: 'class' in
    tailwind.config — see tailwind.config.ts below.
@@ -19,44 +19,44 @@
   --bg-overlay:       rgba(255,255,255,0.85);
 
   /* Borders */
-  --border-subtle:    #e2e8f0;
+  --border-subtle:    rgba(0,87,217,0.18);
   --border-default:   #cbd5e1;
   --border-strong:    #94a3b8;
 
   /* Text */
-  --text-primary:     #0f172a;
+  --text-primary:     #0B1F3A;
   --text-secondary:   #475569;
   --text-muted:       #94a3b8;
   --text-inverted:    #ffffff;
 
-  /* Brand */
-  --brand-50:         #eff6ff;
-  --brand-100:        #dbeafe;
-  --brand-200:        #bfdbfe;
-  --brand-400:        #60a5fa;
-  --brand-500:        #3b82f6;
-  --brand-600:        #2563eb;
-  --brand-700:        #1d4ed8;
-  --brand-900:        #1e3a8a;
+  /* Brand — K9 Info Tech Palette */
+  --brand-50:         #E8F1FF;
+  --brand-100:        #D1E3FF;
+  --brand-200:        #B3D5FF;
+  --brand-400:        #5A9FFD;
+  --brand-500:        #0057D9; /* Royal Blue */
+  --brand-600:        #0047B3; /* Darker Blue */
+  --brand-700:        #003580; /* Dark Blue */
+  --brand-900:        #0B1F3A; /* Dark Navy */
 
   /* Hero gradient */
   --hero-from:        #ffffff;
-  --hero-via:         #f0f9ff;
-  --hero-to:          #dbeafe;
+  --hero-via:         #E8F1FF;
+  --hero-to:          #F5A623; /* Accent Orange */
 
   /* Card */
   --card-bg:          #ffffff;
-  --card-shadow:      0 2px 20px rgba(37,99,235,0.06);
-  --card-shadow-hover:0 8px 40px rgba(37,99,235,0.14);
+  --card-shadow:      0 2px 20px rgba(0,87,217,0.08);
+  --card-shadow-hover:0 8px 40px rgba(0,87,217,0.15);
 
   /* Network dots/lines */
-  --net-dot:          rgba(37,99,235,0.25);
-  --net-line:         rgba(37,99,235,0.18);
+  --net-dot:          rgba(0,87,217,0.25);
+  --net-line:         rgba(0,87,217,0.15);
 
   /* Input */
   --input-bg:         #f8fafc;
   --input-border:     #e2e8f0;
-  --input-focus:      #3b82f6;
+  --input-focus:      #0057D9; /* Royal Blue */
 }
 
 /* ── Dark tokens ─────────────────────────────────────────────────────────── */
@@ -78,34 +78,34 @@
   --text-muted:       #64748b;
   --text-inverted:    #0d1117;
 
-  /* Brand — slightly brighter for dark bg */
-  --brand-50:         #0f1f3d;
-  --brand-100:        #152844;
-  --brand-200:        #1e3a5c;
-  --brand-400:        #60a5fa;
-  --brand-500:        #3b82f6;
-  --brand-600:        #2563eb;
-  --brand-700:        #1d4ed8;
-  --brand-900:        #93c5fd;
+  /* Brand — K9 for dark bg */
+  --brand-50:         #0F1F3D;
+  --brand-100:        #1A2F52;
+  --brand-200:        #2A4573;
+  --brand-400:        #7BA8FF;
+  --brand-500:        #0057D9; /* Royal Blue */
+  --brand-600:        #5A9FFD; /* Light blue for dark */
+  --brand-700:        #B3D5FF; /* Very light blue */
+  --brand-900:        #F5A623; /* Accent Orange */
 
-  /* Hero gradient — dark navy */
-  --hero-from:        #0d1117;
-  --hero-via:         #0f172a;
-  --hero-to:          #111827;
+  /* Hero gradient — dark navy to K9 primary */
+  --hero-from:        #0B1F3A; /* Dark Navy */
+  --hero-via:         #0057D9; /* Royal Blue */
+  --hero-to:          #F5A623; /* Accent Orange */
 
   /* Card */
   --card-bg:          #1c2230;
-  --card-shadow:      0 2px 20px rgba(0,0,0,0.4);
-  --card-shadow-hover:0 8px 40px rgba(0,0,0,0.6);
+  --card-shadow:      0 2px 20px rgba(0,87,217,0.2);
+  --card-shadow-hover:0 8px 40px rgba(0,87,217,0.35);
 
   /* Network */
-  --net-dot:          rgba(96,165,250,0.35);
-  --net-line:         rgba(96,165,250,0.15);
+  --net-dot:          rgba(0,87,217,0.4);
+  --net-line:         rgba(0,87,217,0.2);
 
   /* Input */
   --input-bg:         #161b22;
   --input-border:     #2d3748;
-  --input-focus:      #60a5fa;
+  --input-focus:      #5A9FFD;
 }
 
 /* ── Smooth theme transition ─────────────────────────────────────────────── */
@@ -165,7 +165,7 @@ body {
 }
 .themed-input:focus {
   border-color: var(--input-focus);
-  box-shadow: 0 0 0 3px rgba(59,130,246,0.15);
+  box-shadow: 0 0 0 3px rgba(0,87,217,0.15);
   outline: none;
 }
 .themed-input::placeholder {

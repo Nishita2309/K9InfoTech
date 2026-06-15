@@ -244,7 +244,7 @@ export function Login() {
     background: "rgba(255,255,255,0.04)",
     border: "1px solid rgba(255,255,255,0.1)",
   };
-  const onFocusInput = (e: React.FocusEvent<HTMLInputElement>) => { e.target.style.borderColor = "#3b82f6"; e.target.style.outline = "none"; };
+  const onFocusInput = (e: React.FocusEvent<HTMLInputElement>) => { e.target.style.borderColor = "#0057D9"; e.target.style.outline = "none"; };
   const onBlurInput  = (e: React.FocusEvent<HTMLInputElement>) => { e.target.style.borderColor = "rgba(255,255,255,0.1)"; };
 
   return (
@@ -265,7 +265,7 @@ export function Login() {
             style={{ background: "rgba(255,255,255,0.08)", backdropFilter: "blur(8px)" }}>
             <Sparkles className="w-4 h-4" />
           </div>
-          <span>TechElite</span>
+          <span>K9 Info Tech</span>
         </div>
 
         <div className="relative z-10 flex items-end justify-center" style={{ height: 500 }}>
@@ -289,7 +289,7 @@ export function Login() {
             <div className="w-8 h-8 rounded-lg flex items-center justify-center" style={{ background: "rgba(255,255,255,0.08)" }}>
               <Sparkles className="w-4 h-4" />
             </div>
-            <span>TechElite</span>
+            <span>K9 Info Tech</span>
           </div>
 
           {/* Header */}
@@ -304,7 +304,7 @@ export function Login() {
             {/* Email */}
             <div className="space-y-2">
               <label htmlFor="email" className="flex items-center gap-2 text-sm font-semibold" style={{ color: "rgba(255,255,255,0.7)" }}>
-                <Mail size={14} style={{ color: "#60a5fa" }} />
+                <Mail size={14} style={{ color: "#5A9FFD" }} />
                 Email Address
               </label>
               <input id="email" type="email" name="email"
@@ -320,7 +320,7 @@ export function Login() {
             {/* Password */}
             <div className="space-y-2">
               <label htmlFor="password" className="flex items-center gap-2 text-sm font-semibold" style={{ color: "rgba(255,255,255,0.7)" }}>
-                <Lock size={14} style={{ color: "#60a5fa" }} />
+                <Lock size={14} style={{ color: "#5A9FFD" }} />
                 Password
               </label>
               <div className="relative">

@@ -1,7 +1,7 @@
 // ── src/app/App.tsx ───────────────────────────────────────────────────────
 import { Routes, Route, useLocation, Outlet } from 'react-router-dom';
 import { ScrollToTop }          from './components/ScrollToTop';   // ← ADD
-import { AnnouncementBar }      from './pages/Announcementbar';
+import { AnnouncementBar }      from './components/AnnouncementBar';
 import { Navigation }           from './components/Navigation';
 import { Footer }               from './components/Footer';
 import { AdminLayout }          from './pages/admin/Adminlayout';

@@ -59,7 +59,7 @@ export function NetworkBackground() {
           if (d < MAX_DIST) {
             const alpha = (1 - d / MAX_DIST) * 0.18;
             ctx.beginPath();
-            ctx.strokeStyle = `rgba(37, 99, 235, ${alpha})`;
+            ctx.strokeStyle = `rgba(0, 87, 217, ${alpha})`;
             ctx.lineWidth = 1;
             ctx.moveTo(nodes[i].x, nodes[i].y);
             ctx.lineTo(nodes[j].x, nodes[j].y);
@@ -72,7 +72,7 @@ export function NetworkBackground() {
       for (const n of nodes) {
         ctx.beginPath();
         ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2);
-        ctx.fillStyle = 'rgba(37, 99, 235, 0.25)';
+        ctx.fillStyle = 'rgba(0, 87, 217, 0.25)';
         ctx.fill();
       }
 

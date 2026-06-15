@@ -196,7 +196,7 @@ export function CourseDetail() {
           </p>
           <p className="text-gray-400 text-sm mb-6">Our team will contact you shortly to confirm your enrollment.</p>
           <div className="w-full bg-gray-100 rounded-full h-1.5 overflow-hidden">
-            <motion.div className="h-full bg-gradient-to-r from-blue-500 to-indigo-500 rounded-full"
+            <motion.div className="h-full bg-gradient-to-r from-[#0057D9] to-[#F5A623] rounded-full"
               initial={{ width: 0 }} animate={{ width: '100%' }} transition={{ duration: 3, ease: 'linear' }} />
           </div>
           <p className="text-xs text-gray-400 mt-2">Redirecting to home…</p>
@@ -292,7 +292,7 @@ export function CourseDetail() {
       <section className="relative py-10 bg-white">
         {/* Subtle dot grid texture */}
         <div className="absolute inset-0 opacity-[0.025] pointer-events-none"
-          style={{ backgroundImage: 'radial-gradient(circle, #2563eb 1px, transparent 1px)', backgroundSize: '32px 32px' }} />
+          style={{ backgroundImage: 'radial-gradient(circle, #0057D9 1px, transparent 1px)', backgroundSize: '32px 32px' }} />
 
         <div className="relative z-10 max-w-7xl mx-auto px-6">
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
@@ -304,7 +304,7 @@ export function CourseDetail() {
               <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}
                 transition={{ duration: 0.6 }}
                 className="bg-white border border-blue-100 rounded-2xl p-8 shadow-sm"
-                style={{ boxShadow: '0 2px 20px rgba(37,99,235,0.06)' }}
+                style={{ boxShadow: '0 2px 20px rgba(0,87,217,0.06)' }}
               >
                 <div className="flex items-center gap-3 mb-6">
                   <div className="w-10 h-10 bg-blue-100 rounded-xl flex items-center justify-center">
@@ -334,7 +334,7 @@ export function CourseDetail() {
               {/* <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}
                 transition={{ duration: 0.6 }}
                 className="bg-white border border-gray-100 rounded-2xl p-8 shadow-sm"
-                style={{ boxShadow: '0 2px 20px rgba(37,99,235,0.04)' }}
+                style={{ boxShadow: '0 2px 20px rgba(0,87,217,0.04)' }}
               >
                 <div className="flex items-center justify-between mb-6">
                   <div className="flex items-center gap-3">
@@ -364,7 +364,7 @@ export function CourseDetail() {
               <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}
                 transition={{ duration: 0.6 }}
                 className="bg-white border border-gray-100 rounded-2xl p-8 shadow-sm"
-                style={{ boxShadow: '0 2px 20px rgba(37,99,235,0.04)' }}
+                style={{ boxShadow: '0 2px 20px rgba(0,87,217,0.04)' }}
               >
                 <div className="flex items-center gap-3 mb-6">
                   <div className="w-10 h-10 bg-blue-100 rounded-xl flex items-center justify-center">
@@ -390,7 +390,7 @@ export function CourseDetail() {
               <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}
                 transition={{ duration: 0.6 }}
                 className="bg-white border border-gray-100 rounded-2xl p-8 shadow-sm"
-                style={{ boxShadow: '0 2px 20px rgba(37,99,235,0.04)' }}
+                style={{ boxShadow: '0 2px 20px rgba(0,87,217,0.04)' }}
               >
                 <div className="flex items-center gap-3 mb-6">
                   <div className="w-10 h-10 bg-green-100 rounded-xl flex items-center justify-center">
@@ -424,7 +424,7 @@ export function CourseDetail() {
                       initial={{ opacity: 0, scale: 0.96 }} animate={{ opacity: 1, scale: 1 }}
                       exit={{ opacity: 0, scale: 0.96 }} transition={{ duration: 0.25 }}
                       className="bg-white border border-blue-100 rounded-3xl p-8 shadow-xl"
-                      style={{ boxShadow: '0 8px 40px rgba(37,99,235,0.12)' }}
+                      style={{ boxShadow: '0 8px 40px rgba(0,87,217,0.12)' }}
                     >
                       {/* Enroll CTA */}
                       <motion.button
@@ -478,7 +478,7 @@ export function CourseDetail() {
                       initial={{ opacity: 0, scale: 0.96, y: 10 }} animate={{ opacity: 1, scale: 1, y: 0 }}
                       exit={{ opacity: 0, scale: 0.96 }} transition={{ duration: 0.25 }}
                       className="bg-white border border-blue-100 rounded-3xl p-8 shadow-xl"
-                      style={{ boxShadow: '0 8px 40px rgba(37,99,235,0.12)' }}
+                      style={{ boxShadow: '0 8px 40px rgba(0,87,217,0.12)' }}
                     >
                       <div className="flex items-center gap-3 mb-6">
                         <button onClick={() => setShowEnrollForm(false)}

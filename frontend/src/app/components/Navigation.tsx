@@ -3,7 +3,8 @@ import { useState, useEffect, useRef } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { Menu, X, ChevronDown, LayoutDashboard, LogOut, User, Settings } from 'lucide-react';
 import { ThemeToggle } from './ThemeToggle';
-import logo from '../../assets/logo.png';
+import logo from '../../assets/logo.jpeg';
+
 
 interface UserData {
   name?: string;
@@ -102,7 +103,7 @@ export function Navigation() {
           <Link to="/" className="flex items-center h-full pl-3 shrink-0">
             <img
               src={logo}
-              alt="TechElite IT Solutions"
+              alt="K9 Info Tech Pvt Ltd"
               className="h-18 md:h-20 w-auto object-contain object-left"
             />
           </Link>
@@ -119,12 +120,12 @@ export function Navigation() {
                 <Link key={path} to={path}
                   className={`text-sm font-semibold transition-colors duration-200 relative group
                     ${isActive(path)
-                      ? 'text-blue-600 dark:text-blue-400'
-                      : 'text-gray-700 dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400'
+                      ? 'text-[#0B1F3A] dark:text-[#CBD5E1]'
+                      : 'text-gray-700 dark:text-slate-300 hover:text-[#F5A623] dark:hover:text-[#F5A623]'
                     }`}
                 >
                   {label}
-                  <span className={`absolute -bottom-1 left-0 h-0.5 bg-blue-500 rounded-full transition-all duration-200
+                  <span className={`absolute -bottom-1 left-0 h-0.5 bg-[#0B1F3A] dark:bg-[#CBD5E1] rounded-full transition-all duration-200
                     ${isActive(path) ? 'w-full' : 'w-0 group-hover:w-full'}`} />
                 </Link>
               ))}
@@ -134,8 +135,8 @@ export function Navigation() {
                 <button
                   className={`flex items-center gap-1 text-sm font-semibold transition-colors duration-200
                   ${location.pathname.startsWith('/courses')
-                    ? 'text-blue-600 dark:text-blue-400'
-                    : 'text-gray-700 dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400'
+                    ? 'text-[#0B1F3A] dark:text-[#CBD5E1]'
+                    : 'text-gray-700 dark:text-slate-300 hover:text-[#F5A623] dark:hover:text-[#F5A623]'
                   }`}
                 >
                   Courses
@@ -154,7 +155,7 @@ export function Navigation() {
                     { to: '/courses/placements', label: 'Placements'      },
                   ].map(({ to, label }) => (
                     <Link key={to} to={to}
-                      className="block px-4 py-2.5 text-sm text-gray-700 dark:text-slate-300 hover:bg-blue-50 dark:hover:bg-blue-900/30 hover:text-blue-600 dark:hover:text-blue-400 transition-colors font-medium">
+                      className="block px-4 py-2.5 text-sm text-gray-700 dark:text-slate-300 hover:bg-[#0B1F3A]/5 dark:hover:bg-[#1A2F52] hover:text-[#F5A623] dark:hover:text-[#F5A623] transition-colors font-medium">
                       {label}
                     </Link>
                   ))}
@@ -171,7 +172,7 @@ export function Navigation() {
               <div className="flex items-center gap-3">
                 {isAdmin && (
                   <Link to="/admin"
-                    className="flex items-center gap-1.5 text-sm font-bold px-4 py-2 rounded-xl bg-blue-600 dark:bg-blue-500 text-white hover:bg-blue-700 dark:hover:bg-blue-600 transition-colors shadow-sm">
+                    className="flex items-center gap-1.5 text-sm font-bold px-4 py-2 rounded-xl bg-[#0B1F3A] dark:bg-[#0B1F3A] text-white hover:bg-[#0B1F3A]/80 dark:hover:bg-[#0B1F3A]/80 transition-colors shadow-sm">
                     <LayoutDashboard size={14} /> Dashboard
                   </Link>
                 )}
@@ -179,7 +180,7 @@ export function Navigation() {
                 <div className="relative" ref={profileRef}>
                   <button onClick={() => setIsProfileOpen(v => !v)}
                     className="flex items-center gap-2 pl-1 pr-3 py-1 rounded-full hover:bg-gray-100 dark:hover:bg-slate-800 transition-colors border border-transparent hover:border-gray-200 dark:hover:border-slate-600">
-                    <div className={`w-8 h-8 rounded-full flex items-center justify-center text-xs font-bold text-white shrink-0 ${isAdmin ? 'bg-violet-600' : 'bg-blue-600 dark:bg-blue-500'}`}>
+                    <div className={`w-8 h-8 rounded-full flex items-center justify-center text-xs font-bold text-white shrink-0 ${isAdmin ? 'bg-violet-600' : 'bg-[#0B1F3A] dark:bg-[#0B1F3A]'}`}>
                       {getInitials()}
                     </div>
                     <span className="text-sm font-semibold text-gray-700 dark:text-slate-200 max-w-[110px] truncate">{getDisplayName()}</span>
@@ -190,7 +191,7 @@ export function Navigation() {
                     <div className="absolute right-0 top-full mt-2 w-64 bg-white dark:bg-[#1c2230] rounded-2xl shadow-2xl dark:shadow-[0_8px_40px_rgba(0,0,0,0.7)] border border-gray-100 dark:border-[#2d3748] py-2 z-50">
                       <div className="px-4 py-3 border-b border-gray-100 dark:border-[#2d3748]">
                         <div className="flex items-center gap-3">
-                          <div className={`w-10 h-10 rounded-full flex items-center justify-center text-sm font-bold text-white shrink-0 ${isAdmin ? 'bg-violet-600' : 'bg-blue-600'}`}>
+                          <div className={`w-10 h-10 rounded-full flex items-center justify-center text-sm font-bold text-white shrink-0 ${isAdmin ? 'bg-violet-600' : 'bg-[#0B1F3A]'}`}>
                             {getInitials()}
                           </div>
                           <div className="min-w-0">
@@ -236,11 +237,11 @@ export function Navigation() {
             ) : (
               <>
                 <Link to="/login"
-                  className="text-sm font-semibold text-gray-700 dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400 px-4 py-2 rounded-xl transition-colors">
+                  className="text-sm font-semibold text-gray-700 dark:text-slate-300 hover:text-[#F5A623] dark:hover:text-[#F5A623] px-4 py-2 rounded-xl transition-colors">
                   Login
                 </Link>
                 <Link to="/register"
-                  className="text-sm font-bold bg-blue-600 dark:bg-blue-500 text-white px-5 py-2 rounded-xl hover:bg-blue-700 dark:hover:bg-blue-600 transition-colors shadow-sm">
+                  className="text-sm font-bold bg-[#F5A623] text-white px-5 py-2 rounded-xl hover:bg-[#D98B00] transition-colors shadow-sm">
                   Register
                 </Link>
               </>
@@ -273,7 +274,12 @@ export function Navigation() {
             { to: '/contact',  label: 'Contact'  },
           ].map(({ to, label }) => (
             <Link key={to} to={to}
-              className="block px-3 py-2.5 rounded-xl text-sm font-semibold text-gray-700 dark:text-slate-300 hover:bg-gray-50 dark:hover:bg-slate-800 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
+              className={`block px-3 py-2.5 rounded-xl text-sm font-semibold transition-colors
+                ${isActive(to)
+                  ? 'text-[#0B1F3A] dark:text-[#CBD5E1] bg-gray-50 dark:bg-slate-800'
+                  : 'text-gray-700 dark:text-slate-300 hover:bg-gray-50 dark:hover:bg-slate-800 hover:text-[#F5A623] dark:hover:text-[#F5A623]'
+                }`}
+            >
               {label}
             </Link>
           ))}
@@ -285,14 +291,19 @@ export function Navigation() {
               <ChevronDown size={15} className={`transition-transform ${isCoursesOpen ? 'rotate-180' : ''}`} />
             </button>
             {isCoursesOpen && (
-              <div className="ml-4 mt-1 space-y-1 border-l-2 border-blue-200 dark:border-blue-800 pl-3">
+              <div className="ml-4 mt-1 space-y-1 border-l-2 border-[#0B1F3A]/20 dark:border-[#0B1F3A]/40 pl-3">
                 {[
                   { to: '/courses/online',     label: 'Online Courses'  },
                   { to: '/courses/offline',    label: 'Offline Courses' },
                   { to: '/courses/placements', label: 'Placements'      },
                 ].map(({ to, label }) => (
                   <Link key={to} to={to}
-                    className="block px-2 py-2 text-sm text-gray-600 dark:text-slate-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
+                    className={`block px-2 py-2 text-sm transition-colors
+                      ${location.pathname === to
+                        ? 'text-[#0B1F3A] dark:text-[#CBD5E1] font-semibold'
+                        : 'text-gray-600 dark:text-slate-400 hover:text-[#F5A623] dark:hover:text-[#F5A623]'
+                      }`}
+                  >
                     {label}
                   </Link>
                 ))}
@@ -304,7 +315,7 @@ export function Navigation() {
             {user ? (
               <div className="space-y-1">
                 <div className="flex items-center gap-3 px-3 py-2">
-                  <div className={`w-9 h-9 rounded-full flex items-center justify-center text-sm font-bold text-white shrink-0 ${isAdmin ? 'bg-violet-600' : 'bg-blue-600'}`}>
+                  <div className={`w-9 h-9 rounded-full flex items-center justify-center text-sm font-bold text-white shrink-0 ${isAdmin ? 'bg-violet-600' : 'bg-[#0B1F3A]'}`}>
                     {getInitials()}
                   </div>
                   <div className="min-w-0">
@@ -335,7 +346,7 @@ export function Navigation() {
                   Login
                 </Link>
                 <Link to="/register"
-                  className="flex-1 text-center text-sm font-bold bg-blue-600 text-white py-2.5 rounded-xl hover:bg-blue-700 transition-colors">
+                  className="flex-1 text-center text-sm font-bold bg-[#F5A623] text-white py-2.5 rounded-xl hover:bg-[#D98B00] transition-colors">
                   Register
                 </Link>
               </div>

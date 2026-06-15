@@ -13,7 +13,7 @@ const staticCourses = [
     students: '1800+ students',
     description: 'Master Vulnerability Assessment & Penetration Testing with hands-on labs. No coding background required.',
     topics: ['Network Security', 'VAPT Tools', 'Ethical Hacking', 'Zero Coding'],
-    accent: 'from-blue-700 via-blue-600 to-cyan-500',
+    accent: 'from-[#0057D9] via-[#0047B3] to-[#F5A623]',
     // Ethical hacking / penetration testing visual
     img: 'https://images.unsplash.com/photo-1510511459019-5dda7724fd87?w=600&q=80',
   },
@@ -43,7 +43,7 @@ const staticCourses = [
     students: '1200+ students',
     description: 'Master CI/CD pipelines, Kubernetes, and multi-cloud infrastructure across AWS, Azure, and GCP.',
     topics: ['Jenkins', 'Docker', 'Kubernetes', 'Terraform', 'Multi-Cloud'],
-    accent: 'from-indigo-600 via-blue-600 to-violet-500',
+    accent: 'from-[#0B1F3A] via-[#0057D9] to-[#F5A623]',
     // Server racks / infrastructure
     img: 'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&q=80',
   },
@@ -73,7 +73,7 @@ const staticCourses = [
     students: '1400+ students',
     description: 'Full Java development with manual and automation testing. Industry-ready with Selenium and JUnit.',
     topics: ['Core Java', 'Spring Boot', 'Selenium', 'JUnit', 'API Testing'],
-    accent: 'from-blue-700 via-blue-600 to-indigo-600',
+    accent: 'from-[#0057D9] via-[#0047B3] to-[#0B1F3A]',
     // Software development / coding
     img: 'https://images.unsplash.com/photo-1587620962725-abab7fe55159?w=600&q=80',
   },
@@ -83,7 +83,7 @@ const staticCourses = [
     students: '750+ students',
     description: 'Become a Security Operations Center analyst. Monitor, detect, and respond to cyber threats in real time.',
     topics: ['SIEM Tools', 'Threat Detection', 'Incident Response', 'Log Analysis', 'SOC Workflow'],
-    accent: 'from-slate-700 via-slate-600 to-blue-600',
+    accent: 'from-[#0B1F3A] via-[#132A4C] to-[#0057D9]',
     // Multiple monitors / SOC operations center
     img: 'https://images.unsplash.com/photo-1551808525-51a94da548ce?w=600&q=80',
   },
@@ -98,7 +98,7 @@ function CourseCard({ course, index }: { course: typeof staticCourses[0]; index:
       transition={{ duration: 0.5, delay: index * 0.07 }}
       whileHover={{ y: -6, transition: { duration: 0.22 } }}
       className="group bg-white dark:bg-gray-900 rounded-2xl overflow-hidden border border-gray-100 dark:border-gray-700 hover:border-blue-200 dark:hover:border-blue-600 hover:shadow-2xl transition-all duration-300"
-      style={{ boxShadow: '0 2px 16px rgba(37,99,235,0.06)' }}
+      style={{ boxShadow: '0 2px 16px rgba(0,87,217,0.06)' }}
     >
       <div className="relative h-44 overflow-hidden">
         <img src={course.img} alt={course.title} className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
@@ -213,7 +213,7 @@ export function OnlineCourses() {
             initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.2 }}
             style={{ fontFamily: "'Exo 2', sans-serif" }}>
             Online{' '}
-            <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-600 via-blue-500 to-indigo-500">Courses</span>
+            <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#0057D9] via-[#0057D9] to-[#F5A623]">Courses</span>
           </motion.h1>
 
           <motion.p className="text-lg md:text-xl text-gray-500 dark:text-gray-400 max-w-2xl mx-auto mb-10 leading-relaxed"
@@ -242,7 +242,7 @@ export function OnlineCourses() {
       {/* ── Courses Grid ─────────────────────────────────────────────────── */}
       <section className="relative py-16 bg-white dark:bg-gray-950 overflow-hidden">
         <div className="absolute inset-0 opacity-[0.03] pointer-events-none"
-          style={{ backgroundImage: 'radial-gradient(circle, #2563eb 1px, transparent 1px)', backgroundSize: '32px 32px' }} />
+          style={{ backgroundImage: 'radial-gradient(circle, #0057D9 1px, transparent 1px)', backgroundSize: '32px 32px' }} />
         <div className="relative z-10 max-w-7xl mx-auto px-6">
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="text-center mb-12">
             <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-blue-200 dark:border-blue-800 bg-blue-50 dark:bg-blue-950 text-blue-600 dark:text-blue-300 text-sm font-semibold mb-4">
@@ -250,7 +250,7 @@ export function OnlineCourses() {
             </div>
             <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 dark:text-white mb-3" style={{ fontFamily: "'Exo 2', sans-serif" }}>
               Choose Your{' '}
-              <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-indigo-500">Program</span>
+              <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#0057D9] to-[#F5A623]">Program</span>
             </h2>
             <p className="text-gray-400 dark:text-gray-500 text-lg">Industry-aligned courses built for the modern tech landscape</p>
           </motion.div>
@@ -276,7 +276,7 @@ export function OnlineCourses() {
           <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
             <h2 className="text-4xl md:text-5xl font-black text-gray-900 dark:text-white mb-4" style={{ fontFamily: "'Exo 2', sans-serif" }}>
               Not Sure Which{' '}
-              <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-indigo-500">Course?</span>
+              <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#0057D9] to-[#F5A623]">Course?</span>
             </h2>
             <p className="text-gray-500 dark:text-gray-400 text-xl mb-10">Book a free consultation with our career counselors</p>
             <Link to="/booking"

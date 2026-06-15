@@ -62,10 +62,10 @@ const statusStyle: Record<string, string> = {
 
 // Gradient per course index (cycles)
 const gradients = [
-  'from-blue-500 to-indigo-500',
+  'from-[#0057D9] to-[#F5A623]',
   'from-emerald-500 to-teal-500',
   'from-violet-500 to-purple-500',
-  'from-sky-500 to-blue-500',
+  'from-[#0057D9] to-[#F5A623]',
   'from-orange-500 to-rose-500',
   'from-pink-500 to-fuchsia-500',
 ];
@@ -135,10 +135,10 @@ export function Profile() {
   const pending    = enrollments.filter(e => e.status === 'pending').length;
 
   const achievements = [
-    { icon: BookOpen,    label: 'Enrolled',   value: String(total),     gradient: 'from-blue-500 to-blue-600',     shadow: 'shadow-blue-100 dark:shadow-blue-900/30'     },
+    { icon: BookOpen,    label: 'Enrolled',   value: String(total),     gradient: 'from-[#0057D9] to-[#0047B3]',     shadow: 'shadow-[#E8F1FF] dark:shadow-[#0B1F3A]/30'     },
     { icon: CheckCircle, label: 'Confirmed',   value: String(confirmed), gradient: 'from-emerald-500 to-teal-500',  shadow: 'shadow-emerald-100 dark:shadow-emerald-900/30' },
-    { icon: Award,       label: 'Pending',     value: String(pending),   gradient: 'from-indigo-500 to-indigo-600', shadow: 'shadow-indigo-100 dark:shadow-indigo-900/30'  },
-    { icon: TrendingUp,  label: 'Total',       value: String(total),     gradient: 'from-sky-500 to-blue-500',      shadow: 'shadow-sky-100 dark:shadow-sky-900/30'       },
+    { icon: Award,       label: 'Pending',     value: String(pending),   gradient: 'from-[#F5A623] to-[#0057D9]', shadow: 'shadow-[#E8F1FF] dark:shadow-[#0B1F3A]/30'  },
+    { icon: TrendingUp,  label: 'Total',       value: String(total),     gradient: 'from-[#0057D9] to-[#F5A623]',      shadow: 'shadow-sky-100 dark:shadow-sky-900/30'       },
   ];
 
   // ── Save profile ───────────────────────────────────────────────────────────
@@ -212,7 +212,7 @@ export function Profile() {
             <h1 className="text-4xl md:text-5xl font-extrabold text-gray-900 dark:text-white mb-4"
               style={{ fontFamily: "'Exo 2', sans-serif" }}>
               Your{' '}
-              <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-indigo-500">
+              <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#0057D9] to-[#F5A623]">
                 Learning Dashboard
               </span>
             </h1>
@@ -262,7 +262,7 @@ export function Profile() {
             <div className="bg-white dark:bg-[#1c2230] border-2 border-gray-100 dark:border-[#2d3748] rounded-2xl overflow-hidden shadow-sm hover:shadow-lg dark:hover:shadow-[0_8px_30px_rgba(0,0,0,0.4)] transition-shadow duration-300">
 
               {/* Colour banner */}
-              <div className="h-28 bg-gradient-to-br from-blue-600 to-indigo-600 relative">
+              <div className="h-28 bg-gradient-to-br from-[#0057D9] to-[#F5A623] relative">
                 <div className="absolute inset-0 opacity-[0.08]"
                   style={{ backgroundImage: 'radial-gradient(circle,#fff 1px,transparent 1px)', backgroundSize: '20px 20px' }} />
               </div>
@@ -270,7 +270,7 @@ export function Profile() {
               <div className="px-6 pb-6">
                 {/* Avatar */}
                 <div className="relative -mt-12 mb-4 w-fit">
-                  <div className="w-24 h-24 rounded-full bg-gradient-to-br from-blue-500 to-indigo-500 flex items-center justify-center border-4 border-white dark:border-[#1c2230] shadow-lg">
+                  <div className="w-24 h-24 rounded-full bg-gradient-to-br from-[#0057D9] to-[#F5A623] flex items-center justify-center border-4 border-white dark:border-[#1c2230] shadow-lg">
                     <span className="text-white text-3xl font-black"
                       style={{ fontFamily: "'Exo 2', sans-serif" }}>
                       {profile?.name?.charAt(0)?.toUpperCase() ?? '?'}
@@ -287,7 +287,7 @@ export function Profile() {
                     style={{ fontFamily: "'Exo 2', sans-serif" }}>
                     {profile?.name}
                   </h2>
-                  <p className="text-blue-600 dark:text-blue-400 text-sm font-semibold">TechElite Student</p>
+                  <p className="text-blue-600 dark:text-blue-400 text-sm font-semibold">K9 Info Tech Student</p>
                 </div>
 
                 {/* Info rows */}
@@ -357,7 +357,7 @@ export function Profile() {
                 {/* Empty state */}
                 {!loadingCourses && !coursesError && enrollments.length === 0 && (
                   <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }}
-                    className="bg-gradient-to-br from-blue-50 to-indigo-50 dark:from-blue-900/20 dark:to-indigo-900/20 border-2 border-dashed border-blue-200 dark:border-blue-800/50 rounded-2xl p-10 text-center">
+                    className="bg-gradient-to-br from-[#E8F1FF] to-[#D1E3FF] dark:from-[#0057D9]/20 dark:to-[#F5A623]/20 border-2 border-dashed border-[#B3D5FF] dark:border-[#0057D9]/50 rounded-2xl p-10 text-center\">
                     <BookOpen className="w-12 h-12 text-blue-400 dark:text-blue-500 mx-auto mb-4" />
                     <h4 className="font-bold text-gray-900 dark:text-white mb-2 text-lg"
                       style={{ fontFamily: "'Exo 2', sans-serif" }}>
@@ -438,7 +438,7 @@ export function Profile() {
                 {!loadingCourses && enrollments.length > 0 && (
                   <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.4, delay: enrollments.length * 0.08 + 0.1 }}
-                    className="bg-gradient-to-br from-blue-50 to-indigo-50 dark:from-blue-900/20 dark:to-indigo-900/20 border-2 border-dashed border-blue-200 dark:border-blue-800/50 rounded-2xl p-6 text-center">
+                    className="bg-gradient-to-br from-[#E8F1FF] to-[#D1E3FF] dark:from-[#0057D9]/20 dark:to-[#F5A623]/20 border-2 border-dashed border-[#B3D5FF] dark:border-[#0057D9]/50 rounded-2xl p-6 text-center\">
                     <BookOpen className="w-10 h-10 text-blue-400 dark:text-blue-500 mx-auto mb-3" />
                     <h4 className="font-bold text-gray-900 dark:text-white mb-2">Explore More Courses</h4>
                     <p className="text-gray-500 dark:text-slate-400 text-sm mb-4">Keep growing your skillset</p>

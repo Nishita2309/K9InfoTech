@@ -61,20 +61,20 @@ def register(request):
     # ── 1. Welcome email to the user ──────────────────────────────────────────
     try:
         send_mail(
-            subject="Welcome to TechElite IT Solutions! 🎉",
+            subject="Welcome to K9 Info Tech Pvt Ltd! 🎉",
             message=f"""Hi {name or email},
 
-Thank you for registering with TechElite IT Solutions!
+Thank you for registering with K9 Info Tech Pvt Ltd!
 
 Your account has been created successfully. You can now log in and explore our courses.
 
-Login here: https://techeliteitsolutions.com/login
+Login here: https://www.k9infotech.com/login
 
 If you have any questions, feel free to reach out to us at:
-📧 Techeliteitsolutions.kphb@gmail.com
+📧 info@k9infotech.com
 
 Best regards,
-Team TechElite IT Solutions
+Team K9 Info Tech Pvt Ltd
 """,
             from_email=settings.DEFAULT_FROM_EMAIL,
             recipient_list=[email],
@@ -86,10 +86,10 @@ Team TechElite IT Solutions
     # ── 2. Notification email to admin ────────────────────────────────────────
     try:
         send_mail(
-            subject="New User Registration - TechElite IT Solutions",
+            subject="New User Registration - K9 Info Tech Pvt Ltd",
             message=f"""Hello Admin,
 
-A new user has registered on TechElite IT Solutions.
+A new user has registered on K9 Info Tech Pvt Ltd.
 
 Details:
 - Name    : {name or 'Not provided'}
@@ -99,7 +99,7 @@ Details:
 You can view all users in the admin panel.
 
 Regards,
-TechElite System
+K9 Info Tech System
 """,
             from_email=settings.DEFAULT_FROM_EMAIL,
             recipient_list=settings.ADMIN_EMAILS,

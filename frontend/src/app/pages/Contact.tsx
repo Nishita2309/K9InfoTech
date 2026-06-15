@@ -8,44 +8,21 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "LocalBusiness",
-      "name": "Tech Elite IT Solutions",
-      "url": "https://www.techeliteitsolutions.com",
-      "telephone": "+91 9188494949 ",
+      "name": "K9 Info Tech Pvt Ltd",
+      "url": "https://www.k9infotech.com",
+      "telephone": "+91 9188494949",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Hyderabad",
+        "streetAddress": "Plot no.231, 2nd floor, Road no.12, Swamy Ayyappa Society, Madhapur",
         "addressLocality": "Hyderabad",
         "addressRegion": "Telangana",
+        "postalCode": "500081",
         "addressCountry": "IN"
       },
       "geo": {
         "@type": "GeoCoordinates",
         "latitude": 17.4487,
         "longitude": 78.3717
-      },
-      "openingHoursSpecification": {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
-        "opens": "09:00",
-        "closes": "19:00"
-      }
-    },
-    {
-      "@type": "LocalBusiness",
-      "name": "Tech Elite IT Solutions KPHB",
-      "url": "https://www.techeliteitsolutions.com",
-      "telephone": "+919133454949",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "KPHB Colony",
-        "addressLocality": "Hyderabad",
-        "addressRegion": "Telangana",
-        "addressCountry": "IN"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 17.4947,
-        "longitude": 78.3996
       },
       "openingHoursSpecification": {
         "@type": "OpeningHoursSpecification",
@@ -60,18 +37,11 @@ const jsonLd = {
 // ── Location data ─────────────────────────────────────────────────────────────
 const locations = [
   {
-    name: "Tech Elite IT Solutions",
+    name: "K9 Info Tech Pvt Ltd",
     label: "Madhapur Branch",
-    address: "Hyderabad, Telangana",
+    address: "Plot no.231, Swamy Ayyappa Society, Madhapur, Hyderabad",
     phone: "+91 9188494949",
     mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d121799.31210115478!2d78.25010542387909!3d17.448773999999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb911fe3b4ff87%3A0x45545e58029b8dab!2sTech%20Elite%20IT%20solutions!5e0!3m2!1sen!2sin!4v1774014467752!5m2!1sen!2sin"
-  },
-  {
-    name: "Tech Elite IT Solutions KPHB",
-    label: "KPHB Branch",
-    address: "KPHB, Hyderabad, Telangana",
-    phone: "9133966888",
-    mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d121799.31210115478!2d78.25010542387909!3d17.448773999999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x82d7e19452198a47%3A0xc3b6f2d62f272075!2sTech%20Elite%20IT%20Solutions%20Kphb!5e0!3m2!1sen!2sin!4v1774014488352!5m2!1sen!2sin"
   }
 ];
 
@@ -189,31 +159,31 @@ export function Contact() {
           font-size: clamp(90px, 16vw, 210px);
           letter-spacing: -0.03em;
           color: transparent;
-          -webkit-text-stroke: 2.5px rgba(37, 99, 235, 0.20);
+          -webkit-text-stroke: 2.5px rgba(0, 87, 217, 0.20);
           background-image: linear-gradient(
             180deg,
-            rgba(37, 99, 235, 0.09) 0%,
-            rgba(79, 70, 229, 0.03) 100%
+            rgba(0, 87, 217, 0.09) 0%,
+            rgba(11, 31, 58, 0.03) 100%
           );
           -webkit-background-clip: text;
           background-clip: text;
         }
         .dark .contact-watermark {
-          -webkit-text-stroke: 2.5px rgba(96, 165, 250, 0.55);
+          -webkit-text-stroke: 2.5px rgba(0, 87, 217, 0.55);
           background-image: linear-gradient(
             180deg,
-            rgba(96, 165, 250, 0.18) 0%,
-            rgba(129, 140, 248, 0.06) 100%
+            rgba(0, 87, 217, 0.18) 0%,
+            rgba(245, 166, 35, 0.06) 100%
           );
-          filter: drop-shadow(0 0 24px rgba(96, 165, 250, 0.18));
+          filter: drop-shadow(0 0 24px rgba(0, 87, 217, 0.18));
         }
         .branch-tab-active {
-          background: linear-gradient(135deg, #2563eb 0%, #4f46e5 100%);
-          box-shadow: 0 4px 20px rgba(79,70,229,0.35), 0 0 0 1px rgba(255,255,255,0.12) inset;
+          background: linear-gradient(135deg, #0057D9 0%, #0B1F3A 100%);
+          box-shadow: 0 4px 20px rgba(0,87,217,0.35), 0 0 0 1px rgba(255,255,255,0.12) inset;
           color: white;
         }
         .dark .branch-tab-active {
-          box-shadow: 0 4px 24px rgba(79,70,229,0.45), 0 0 0 1px rgba(255,255,255,0.08) inset;
+          box-shadow: 0 4px 24px rgba(0,87,217,0.45), 0 0 0 1px rgba(255,255,255,0.08) inset;
         }
       `}</style>
 
@@ -279,13 +249,13 @@ export function Contact() {
 
               <div className="flex flex-col gap-3">
                 <motion.div {...fadeUp(0.18)}>
-                  <InfoCard icon={Mail}   label="Email us"      value="info@techeliteitsolutions.com" href="mailto:info@techeliteitsolutions.com" />
+                  <InfoCard icon={Mail}   label="Email us"      value="info@k9infotech.com" href="mailto:info@k9infotech.com" />
                 </motion.div>
                 <motion.div {...fadeUp(0.23)}>
-                  <InfoCard icon={Phone}  label="Call us"       value="9133966888 · 9133454949"       href="tel:+919133966888" />
+                  <InfoCard icon={Phone}  label="Call us"       value="+91 9188494949 · +91 9133919666"       href="tel:+919188494949" />
                 </motion.div>
                 <motion.div {...fadeUp(0.28)}>
-                  <InfoCard icon={MapPin} label="Our locations" value="Madhapur Branch · KPHB Branch, Hyderabad" />
+                  <InfoCard icon={MapPin} label="Our location" value="Madhapur Branch, Hyderabad" />
                 </motion.div>
                 <motion.div {...fadeUp(0.33)}>
                   <InfoCard icon={Clock}  label="Working hours" value="Mon – Sat: 9:00 AM – 7:00 PM" />
@@ -342,8 +312,8 @@ export function Contact() {
                     className="w-full flex items-center justify-center gap-2 py-4 rounded-xl
                       font-semibold text-sm text-white transition-all duration-300 disabled:opacity-60"
                     style={{
-                      background: 'linear-gradient(135deg, #2563eb 0%, #4f46e5 100%)',
-                      boxShadow: '0 4px 20px rgba(79,70,229,0.28)',
+                      background: 'linear-gradient(135deg, #0057D9 0%, #0B1F3A 100%)',
+                      boxShadow: '0 4px 20px rgba(0,87,217,0.28)',
                     }}
                   >
                     {loading ? 'Sending...' : 'Submit'}
@@ -372,8 +342,8 @@ export function Contact() {
                   hover:shadow-md dark:hover:shadow-[0_4px_20px_rgba(0,0,0,0.4)]"
                 style={{ backdropFilter: 'blur(10px)' }}
               >
-                <div className="text-2xl font-black mb-1 text-gray-900 dark:text-white">{stat.value}</div>
-                <div className="text-[10px] font-semibold uppercase tracking-widest text-gray-400 dark:text-slate-500">{stat.label}</div>
+                <div className="text-2xl font-black mb-1 text-[#F5A623]">{stat.value}</div>
+                <div className="text-[10px] font-semibold uppercase tracking-widest text-[#0B1F3A] dark:text-slate-300">{stat.label}</div>
               </motion.div>
             ))}
           </motion.div>
@@ -404,56 +374,58 @@ export function Contact() {
           {/* role="tablist" + aria-* for full keyboard accessibility        */}
           <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
 
-            {/* Tab buttons */}
-            <div
-              role="tablist"
-              aria-label="Branch locations"
-              className="flex items-center gap-2 p-1.5 rounded-2xl
-                bg-white/70 dark:bg-[#1c2230]/80
-                border border-blue-100/50 dark:border-[#2d3748]
-                shadow-sm"
-              style={{ backdropFilter: 'blur(12px)' }}
-            >
-              {locations.map((loc, idx) => (
-                <motion.button
-                  key={idx}
-                  role="tab"
-                  aria-selected={activeLocation === idx}
-                  aria-controls={`map-panel-${idx}`}
-                  id={`tab-${idx}`}
-                  onClick={() => setActiveLocation(idx)}
-                  onKeyDown={(e) => {
-                    if (e.key === 'ArrowRight') setActiveLocation((idx + 1) % locations.length);
-                    if (e.key === 'ArrowLeft')  setActiveLocation((idx - 1 + locations.length) % locations.length);
-                  }}
-                  whileHover={{ scale: activeLocation === idx ? 1 : 1.03 }}
-                  whileTap={{ scale: 0.97 }}
-                  className={`
-                    relative flex items-center gap-2.5 px-5 py-2.5 rounded-xl
-                    text-sm font-semibold transition-all duration-300 outline-none
-                    focus-visible:ring-2 focus-visible:ring-blue-400 focus-visible:ring-offset-1
-                    ${activeLocation === idx
-                      ? 'branch-tab-active'
-                      : 'text-gray-500 dark:text-slate-400 hover:text-gray-800 dark:hover:text-slate-200 hover:bg-blue-50/60 dark:hover:bg-blue-900/20'
-                    }
-                  `}
-                >
-                  {/* Active indicator dot */}
-                  <span className={`w-2 h-2 rounded-full flex-shrink-0 transition-all duration-300 ${
-                    activeLocation === idx
-                      ? 'bg-white/90 shadow-[0_0_6px_rgba(255,255,255,0.8)]'
-                      : 'bg-gray-300 dark:bg-slate-600'
-                  }`} />
-                  {loc.label}
-                  {/* Live pulse on active */}
-                  {activeLocation === idx && (
-                    <span className="ml-0.5 flex items-center">
-                      <span className="w-1.5 h-1.5 rounded-full bg-green-300 animate-pulse" />
-                    </span>
-                  )}
-                </motion.button>
-              ))}
-            </div>
+            {/* Tab buttons - only show if there are multiple locations */}
+            {locations.length > 1 && (
+              <div
+                role="tablist"
+                aria-label="Branch locations"
+                className="flex items-center gap-2 p-1.5 rounded-2xl
+                  bg-white/70 dark:bg-[#1c2230]/80
+                  border border-blue-100/50 dark:border-[#2d3748]
+                  shadow-sm"
+                style={{ backdropFilter: 'blur(12px)' }}
+              >
+                {locations.map((loc, idx) => (
+                  <motion.button
+                    key={idx}
+                    role="tab"
+                    aria-selected={activeLocation === idx}
+                    aria-controls={`map-panel-${idx}`}
+                    id={`tab-${idx}`}
+                    onClick={() => setActiveLocation(idx)}
+                    onKeyDown={(e) => {
+                      if (e.key === 'ArrowRight') setActiveLocation((idx + 1) % locations.length);
+                      if (e.key === 'ArrowLeft')  setActiveLocation((idx - 1 + locations.length) % locations.length);
+                    }}
+                    whileHover={{ scale: activeLocation === idx ? 1 : 1.03 }}
+                    whileTap={{ scale: 0.97 }}
+                    className={`
+                      relative flex items-center gap-2.5 px-5 py-2.5 rounded-xl
+                      text-sm font-semibold transition-all duration-300 outline-none
+                      focus-visible:ring-2 focus-visible:ring-blue-400 focus-visible:ring-offset-1
+                      ${activeLocation === idx
+                        ? 'branch-tab-active'
+                        : 'text-gray-500 dark:text-slate-400 hover:text-gray-800 dark:hover:text-slate-200 hover:bg-blue-50/60 dark:hover:bg-blue-900/20'
+                      }
+                    `}
+                  >
+                    {/* Active indicator dot */}
+                    <span className={`w-2 h-2 rounded-full flex-shrink-0 transition-all duration-300 ${
+                      activeLocation === idx
+                        ? 'bg-white/90 shadow-[0_0_6px_rgba(255,255,255,0.8)]'
+                        : 'bg-gray-300 dark:bg-slate-600'
+                    }`} />
+                    {loc.label}
+                    {/* Live pulse on active */}
+                    {activeLocation === idx && (
+                      <span className="ml-0.5 flex items-center">
+                        <span className="w-1.5 h-1.5 rounded-full bg-green-300 animate-pulse" />
+                      </span>
+                    )}
+                  </motion.button>
+                ))}
+              </div>
+            )}
 
             {/* Active branch info pill */}
             <AnimatePresence mode="wait">
@@ -563,8 +535,8 @@ export function Contact() {
                 transition={{ duration: 0.3, delay: 0.1 }}
                 className="absolute top-4 right-5 z-10 px-3 py-1.5 rounded-full text-[11px] font-bold text-white"
                 style={{
-                  background: 'linear-gradient(135deg, #2563eb 0%, #4f46e5 100%)',
-                  boxShadow: '0 4px 14px rgba(79,70,229,0.4)',
+                  background: 'linear-gradient(135deg, #0057D9 0%, #0B1F3A 100%)',
+                  boxShadow: '0 4px 14px rgba(0,87,217,0.4)',
                 }}
               >
                 {currentLocation.label}

@@ -119,7 +119,7 @@ export function AdminAnnouncements() {
           </div>
           <div
             className="relative overflow-hidden h-10"
-            style={{ background: 'linear-gradient(90deg, #1e40af, #2563eb, #3b82f6, #1d4ed8)' }}
+            style={{ background: 'linear-gradient(90deg, #0B1F3A, #0057D9, #0057D9, #0B1F3A)' }}
           >
             <div className="absolute inset-0 flex items-center px-4 gap-6 overflow-hidden">
               <Megaphone size={13} className="text-white/80 shrink-0" />

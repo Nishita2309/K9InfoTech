@@ -52,11 +52,11 @@ const successStories = [
   },
   {
     name: 'Priya Sharma', course: 'Data Science', company: 'Microsoft', package: '₹15 LPA',
-    testimonial: 'TechElite not only taught me technical skills but also prepared me for interviews. Forever grateful!',
+    testimonial: 'K9 Info Tech not only taught me technical skills but also prepared me for interviews. Forever grateful!',
   },
   {
     name: 'Amit Patel', course: 'MERN Stack', company: 'Infosys', package: '₹8 LPA',
-    testimonial: 'From zero coding knowledge to getting placed in Infosys. The journey was amazing with TechElite.',
+    testimonial: 'From zero coding knowledge to getting placed in Infosys. The journey was amazing with K9 Info Tech.',
   },
 ];
 
@@ -81,15 +81,15 @@ function StatCard({ stat, index }: { stat: typeof placementStats[0]; index: numb
       transition={{ duration: 0.5, delay: index * 0.1 }}
       whileHover={{ y: -6 }}
       className="group relative bg-white border border-blue-100 rounded-2xl p-8 text-center shadow-sm hover:shadow-xl hover:border-blue-300 transition-all duration-300 overflow-hidden"
-      style={{ boxShadow: '0 2px 16px rgba(37,99,235,0.06)' }}
+      style={{ boxShadow: '0 2px 16px rgba(0,87,217,0.06)' }}
     >
-      <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-blue-500 to-indigo-500 opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-t-2xl" />
+      <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-[#0057D9] to-[#F5A623] opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-t-2xl" />
       <div className="absolute top-0 left-0 w-4 h-4 border-t-2 border-l-2 border-blue-200 rounded-tl-2xl" />
       <div className="w-14 h-14 bg-blue-50 border border-blue-100 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:bg-blue-100 transition-colors duration-300">
         <stat.icon className="text-blue-600" size={26} />
       </div>
-      <div className="text-4xl font-black text-gray-900 mb-2" style={{ fontFamily: "'Exo 2', sans-serif" }}>{stat.number}</div>
-      <div className="text-gray-400 font-semibold text-sm uppercase tracking-wider">{stat.label}</div>
+      <div className="text-4xl font-black text-[#F5A623] mb-2" style={{ fontFamily: "'Exo 2', sans-serif" }}>{stat.number}</div>
+      <div className="text-[#0B1F3A] font-semibold text-sm uppercase tracking-wider">{stat.label}</div>
     </motion.div>
   );
 }
@@ -123,7 +123,7 @@ export function Placements() {
             initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.2 }}
             style={{ fontFamily: "'Exo 2', sans-serif" }}>
             Placement{' '}
-            <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-600 via-blue-500 to-indigo-500">Assistance</span>
+            <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#0057D9] via-[#0057D9] to-[#F5A623]">Assistance</span>
           </motion.h1>
 
           <motion.p className="text-lg md:text-xl text-gray-500 max-w-2xl mx-auto leading-relaxed"
@@ -138,7 +138,7 @@ export function Placements() {
       {/* ── Stats ────────────────────────────────────────────────────────── */}
       <section className="relative py-20 bg-white overflow-hidden">
         <div className="absolute inset-0 opacity-[0.03] pointer-events-none"
-          style={{ backgroundImage: 'radial-gradient(circle, #2563eb 1px, transparent 1px)', backgroundSize: '32px 32px' }} />
+          style={{ backgroundImage: 'radial-gradient(circle, #0057D9 1px, transparent 1px)', backgroundSize: '32px 32px' }} />
         <div className="relative z-10 max-w-7xl mx-auto px-6">
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="text-center mb-12">
             <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-blue-200 bg-blue-50 text-blue-600 text-sm font-semibold mb-4">
@@ -146,7 +146,7 @@ export function Placements() {
             </div>
             <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900" style={{ fontFamily: "'Exo 2', sans-serif" }}>
               Our{' '}
-              <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-indigo-500">Track Record</span>
+              <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#0057D9] to-[#F5A623]">Track Record</span>
             </h2>
           </motion.div>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
@@ -172,7 +172,7 @@ export function Placements() {
             </div>
             <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900" style={{ fontFamily: "'Exo 2', sans-serif" }}>
               Our Placement{' '}
-              <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-indigo-500">Process</span>
+              <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#0057D9] to-[#F5A623]">Process</span>
             </h2>
           </motion.div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -181,11 +181,11 @@ export function Placements() {
                 initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: index * 0.1 }} whileHover={{ y: -4 }}
                 className="group bg-white/90 backdrop-blur-sm border border-gray-100 rounded-2xl p-6 hover:border-blue-200 hover:shadow-xl transition-all duration-300 overflow-hidden relative"
-                style={{ boxShadow: '0 2px 12px rgba(37,99,235,0.05)' }}
+                style={{ boxShadow: '0 2px 12px rgba(0,87,217,0.05)' }}
               >
-                <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-blue-500 to-indigo-500 opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-t-2xl" />
+                <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-[#0057D9] to-[#F5A623] opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-t-2xl" />
                 <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 bg-gradient-to-br from-blue-600 to-indigo-600 text-white rounded-xl flex items-center justify-center font-black text-lg flex-shrink-0 shadow-md shadow-blue-100">
+                  <div className="w-12 h-12 bg-gradient-to-br from-[#0057D9] to-[#F5A623] text-white rounded-xl flex items-center justify-center font-black text-lg flex-shrink-0 shadow-md shadow-[#0057D9]/30">
                     {item.step}
                   </div>
                   <div>
@@ -202,7 +202,7 @@ export function Placements() {
       {/* ── Success Stories ───────────────────────────────────────────────── */}
       {/* <section className="relative py-20 bg-white overflow-hidden">
         <div className="absolute inset-0 opacity-[0.03] pointer-events-none"
-          style={{ backgroundImage: 'radial-gradient(circle, #2563eb 1px, transparent 1px)', backgroundSize: '32px 32px' }} />
+          style={{ backgroundImage: 'radial-gradient(circle, #0057D9 1px, transparent 1px)', backgroundSize: '32px 32px' }} />
         <div className="relative z-10 max-w-7xl mx-auto px-6">
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="text-center mb-14">
             <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-blue-200 bg-blue-50 text-blue-600 text-sm font-semibold mb-4">
@@ -210,7 +210,7 @@ export function Placements() {
             </div>
             <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900" style={{ fontFamily: "'Exo 2', sans-serif" }}>
               Success{' '}
-              <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-indigo-500">Stories</span>
+              <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#0057D9] to-[#F5A623]">Stories</span>
             </h2>
           </motion.div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -219,11 +219,11 @@ export function Placements() {
                 initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: index * 0.15 }} whileHover={{ y: -5 }}
                 className="group bg-white border border-gray-100 rounded-2xl p-8 hover:border-blue-200 hover:shadow-xl transition-all duration-300 overflow-hidden relative"
-                style={{ boxShadow: '0 2px 16px rgba(37,99,235,0.05)' }}
+                style={{ boxShadow: '0 2px 16px rgba(0,87,217,0.05)' }}
               >
-                <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-blue-500 to-indigo-500 opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-t-2xl" />
+                <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-[#0057D9] to-[#F5A623] opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-t-2xl" />
                 <div className="flex items-center gap-4 mb-5">
-                  <div className="w-14 h-14 bg-gradient-to-br from-blue-600 to-indigo-600 rounded-full flex items-center justify-center text-white text-2xl font-black shadow-md shadow-blue-100">
+                  <div className="w-14 h-14 bg-gradient-to-br from-[#0057D9] to-[#0B1F3A] rounded-full flex items-center justify-center text-white text-2xl font-black shadow-md shadow-blue-100">
                     {story.name.charAt(0)}
                   </div>
                   <div>
@@ -263,7 +263,7 @@ export function Placements() {
             </div>
             <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900" style={{ fontFamily: "'Exo 2', sans-serif" }}>
               Hiring{' '}
-              <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-indigo-500">Partners</span>
+              <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#0057D9] to-[#F5A623]">Partners</span>
             </h2>
           </motion.div>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
@@ -283,12 +283,12 @@ export function Placements() {
       {/* ── What We Offer ─────────────────────────────────────────────────── */}
       <section className="relative py-20 bg-white overflow-hidden">
         <div className="absolute inset-0 opacity-[0.03] pointer-events-none"
-          style={{ backgroundImage: 'radial-gradient(circle, #2563eb 1px, transparent 1px)', backgroundSize: '32px 32px' }} />
+          style={{ backgroundImage: 'radial-gradient(circle, #0057D9 1px, transparent 1px)', backgroundSize: '32px 32px' }} />
         <div className="relative z-10 max-w-7xl mx-auto px-6">
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="text-center mb-12">
             <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900" style={{ fontFamily: "'Exo 2', sans-serif" }}>
               What We{' '}
-              <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-indigo-500">Offer</span>
+              <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#0057D9] to-[#F5A623]">Offer</span>
             </h2>
           </motion.div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -298,7 +298,7 @@ export function Placements() {
                 whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: index * 0.08 }} whileHover={{ x: 4 }}
                 className="flex items-center gap-4 bg-white border border-gray-100 rounded-2xl p-5 hover:border-blue-200 hover:shadow-lg transition-all duration-300 group"
-                style={{ boxShadow: '0 1px 8px rgba(37,99,235,0.04)' }}
+                style={{ boxShadow: '0 1px 8px rgba(0,87,217,0.04)' }}
               >
                 <div className="w-9 h-9 bg-blue-50 border border-blue-100 rounded-xl flex items-center justify-center flex-shrink-0 group-hover:bg-blue-600 group-hover:border-blue-600 transition-colors duration-300">
                   <CheckCircle className="text-blue-600 group-hover:text-white transition-colors duration-300" size={16} />

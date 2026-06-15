@@ -49,13 +49,13 @@ export function AdminLayout() {
 
       {/* Brand */}
       <div className={`px-4 pt-6 pb-5 flex items-center gap-3 ${mini ? 'justify-center px-2' : ''}`}>
-        <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-blue-500 to-blue-700 flex items-center justify-center shrink-0 shadow-lg shadow-blue-900/40">
+        <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-[#0057D9] to-[#0047B3] flex items-center justify-center shrink-0 shadow-lg shadow-[#0057D9]/40">
           <Globe size={17} className="text-white" />
         </div>
         {!mini && (
           <div>
             <p className="text-white font-black text-sm tracking-tight leading-none" style={{ fontFamily: "'Exo 2', sans-serif" }}>
-              TechElite
+              K9 Info Tech
             </p>
             <p className="text-blue-300/60 text-[9px] uppercase tracking-[0.2em] mt-0.5">Admin Panel</p>
           </div>
@@ -127,7 +127,7 @@ export function AdminLayout() {
 
         {!mini && (
           <div className="flex items-center gap-2.5 px-3 py-2.5 mt-1 rounded-xl bg-white/[0.04] border border-white/[0.06]">
-            <div className="w-7 h-7 rounded-full bg-gradient-to-br from-blue-400 to-blue-600 flex items-center justify-center text-white text-xs font-black shrink-0">
+            <div className="w-7 h-7 rounded-full bg-gradient-to-br from-[#5A9FFD] to-[#0057D9] flex items-center justify-center text-white text-xs font-black shrink-0">
               {avatar}
             </div>
             <div className="min-w-0 flex-1">
@@ -196,7 +196,7 @@ export function AdminLayout() {
               )}
             </button>
             <div className="flex items-center gap-2 pl-2 border-l border-slate-200">
-              <div className="w-7 h-7 rounded-full bg-gradient-to-br from-blue-400 to-blue-600 flex items-center justify-center text-white text-xs font-black">
+              <div className="w-7 h-7 rounded-full bg-gradient-to-br from-[#5A9FFD] to-[#0057D9] flex items-center justify-center text-white text-xs font-black">
                 {avatar}
               </div>
               <span className="hidden sm:block text-xs font-semibold text-slate-600">{displayName}</span>
