@@ -134,7 +134,7 @@ export function Services() {
       {/* ══════════════════════════════════════════════════════════════════
           HERO — Full-width with carousel centred + supporting copy
       ══════════════════════════════════════════════════════════════════ */}
-      <section className="relative pt-28 pb-24 overflow-hidden bg-gradient-to-b from-[#F8FAFC] via-[#E8F1FF]/30 to-white">
+      <section className="relative pt-16 pb-24 overflow-hidden bg-gradient-to-b from-[#F8FAFC] via-[#E8F1FF]/30 to-white">
 
         {/* Dot grid texture */}
         <div

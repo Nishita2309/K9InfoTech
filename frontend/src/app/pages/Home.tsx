@@ -280,7 +280,7 @@ export function Home() {
     <div className="min-h-screen bg-white dark:bg-[#0d1117]">
 
       {/* ─── Hero ─── */}
-      <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
+      <section className="relative min-h-[85vh] flex items-start justify-center overflow-hidden pt-24 lg:pt-16 pb-16">
         <div className="absolute inset-0 z-0 bg-gradient-to-br from-white via-[#E8F1FF] to-[#D1E3FF] dark:from-[#0d1117] dark:via-[#0f172a] dark:to-[#111827]" />
         <NetworkBackground />
 
@@ -293,8 +293,8 @@ export function Home() {
             animate={{ y: [0,50,0], x: [0,60,0], scale: [1,1.1,1] }} transition={{ duration: 19, repeat: Infinity, ease: 'easeInOut' }} />
         </div>
 
-        <div className="relative z-10 max-w-7xl mx-auto px-6 pt-24 pb-16 w-full">
-          <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-10">
+        <div className="relative z-10 max-w-7xl mx-auto px-6 w-full">
+          <div className="flex flex-col-reverse lg:flex-row lg:items-start gap-12 lg:gap-10">
             <div className="flex-1 text-center lg:text-left">
               <motion.h1
                 className="text-5xl md:text-6xl xl:text-[4.25rem] font-extrabold text-gray-900 dark:text-white mb-6 leading-tight tracking-tight"
@@ -352,7 +352,7 @@ export function Home() {
               <div className="relative w-full max-w-[460px] aspect-square">
                 <div className="absolute inset-0 rounded-full bg-blue-200/40 dark:bg-blue-500/10 blur-3xl" />
                 <div className="absolute inset-6 rounded-full border border-blue-200/70 dark:border-blue-700/40" />
-                <DotLottieReact src="https://lottie.host/bf2dd201-294a-4240-b169-71d90d90b050/HKKu2urWZ9.lottie"
+                <DotLottieReact src="https://lottie.host/c3c5d55d-2b01-43d4-8920-c2bd9316cdaf/t7bP8rjd0D.lottie"
                   autoplay loop style={{ width: '100%', height: '100%', position: 'relative', zIndex: 1 }} />
               </div>
             </motion.div>

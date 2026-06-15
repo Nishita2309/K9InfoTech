@@ -11,15 +11,17 @@ import { motion, AnimatePresence } from 'motion/react';
 import { DotLottieReact } from '@lottiefiles/dotlottie-react';
 
 const LOTTIE_SRCS = [
-  'https://lottie.host/8ee12f48-0c20-46db-820a-0a2881f0a36e/9HInnDC3y2.lottie',
-  'https://lottie.host/bdd9b490-3f0a-4506-8c6a-f48a6a372b07/nW1RKyYOKC.lottie',
-  'https://lottie.host/8f021569-9713-4bbf-9942-7c539ac3f986/9WDfCvWG4x.lottie',
+  'https://lottie.host/73cca761-bd22-4ac5-b97a-9e3967ed2272/JXuTf2uJPZ.lottie',
+  'https://lottie.host/09dd25d1-71ee-4ce2-a573-f3b65aace9e8/QJ604lxc1z.lottie',
+  'https://lottie.host/ffc47b4b-021b-4343-aea1-a8837d899b96/X4GvYzLPTj.lottie',
+  'https://lottie.host/773cd2f5-4b61-4b68-a92f-d8b787dfaf61/87sbzxNNVC.lottie',
 ];
 
 const LABELS = [
   'Cybersecurity & Cloud',
   'DevOps Engineering',
   'Data Science & AI',
+  'Enterprise Architecture',
 ];
 
 const INTERVAL_MS = 4000;
