@@ -22,11 +22,12 @@ import { Contact }        from './pages/Contact';
 import { Booking }        from './pages/Booking';
 import { Login }          from './pages/Login';
 import { Register }       from './pages/Register';
+import { ForgotPassword } from './pages/ForgotPassword';
 import { Profile }        from './pages/Profile';
 
 function PublicLayout() {
   const location = useLocation();
-  const hideFooter = ['/login', '/register'].includes(location.pathname);
+  const hideFooter = ['/login', '/register', '/forgot-password'].includes(location.pathname);
 
 return (
   <>
@@ -74,6 +75,7 @@ export default function App() {
           <Route path="/booking"            element={<Booking />} />
           <Route path="/login"              element={<Login />} />
           <Route path="/register"           element={<Register />} />
+          <Route path="/forgot-password"    element={<ForgotPassword />} />
           <Route path="/profile"            element={<Profile />} />
         </Route>
       </Routes>
